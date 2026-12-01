@@ -1,126 +1,144 @@
 {
     "edition": {
-        "start": "2026-11-27",
-        "end": "2026-11-29",
-        "date_display": "November 27–29",
-        "updated": "2026-11-24",
-        "updated_display": "November 24, 2026",
+        "start": "2026-12-04",
+        "end": "2026-12-06",
+        "date_display": "December 4–6",
+        "updated": "2026-12-01",
+        "updated_display": "December 1, 2026",
         "title": "This weekend on Keowee + Jocassee",
-        "dek": "Thanksgiving weekend brings two shows to Walhalla Performing Arts Center — a Fleetwood Mac tribute Friday and Celtic Angels Christmas Sunday — plus a window-decorating contest and a little man-made snow downtown, a holiday market and workshops at the Seneca Treehouse Project, and both lakeside breweries running their usual Friday-through-Sunday music and food trucks.",
+        "dek": "The holidays land all at once: Walhalla lights its Main Street tree Friday and runs Christmas on Main and its evening parade Saturday, Seneca brings Santa to the Alexander Amphitheater both nights, storyteller Sean Dietrich plays the Walhalla PAC Saturday, and the lakeside breweries keep their usual weekend music and food trucks going.",
         "events": [
             {
                 "day": "Friday",
-                "date_display": "November 27",
-                "date": "2026-11-27",
+                "date_display": "December 4",
+                "date": "2026-12-04",
                 "tag": "Walhalla",
-                "title": "Rumours: A Fleetwood Mac Tribute Returns 2026",
-                "body": "The long-running Fleetwood Mac tribute act plays the Walhalla Performing Arts Center stage for a post-Thanksgiving night out. Note: some ticket resellers list this wrong — the venue's own calendar confirms Friday.",
-                "note": "$57–$77 · 7:30pm · Walhalla Performing Arts Center",
-                "url": "https://walhallapac.com/events/",
-                "source": "Walhalla Performing Arts Center"
-            },
-            {
-                "day": "Friday",
-                "date_display": "November 27",
-                "date": "2026-11-27",
-                "tag": "Walhalla",
-                "title": "Window decorating contest and a little snow, downtown Walhalla",
-                "body": "Downtown businesses deck out their storefronts for the City of Walhalla's holiday window contest, with community leaders judging and prizes for the winners. Up the street at the Sunni Ann Mercantile, \"It's Snowing at the Mercantile\" brings artificial snowfall, giveaways, and specials for a half hour.",
-                "note": "Snow event free, 1–1:30pm · window contest all day, downtown Walhalla",
+                "title": "Walhalla Main Street Christmas Tree Lighting",
+                "body": "Downtown Walhalla lights its Main Street Christmas tree with live music and seasonal treats, kicking off the town's holiday weekend.",
+                "note": "Free · downtown Walhalla, check site for time",
                 "url": "https://visitoconeesc.com/events/",
                 "source": "Visit Oconee SC"
             },
             {
                 "day": "Friday & Saturday",
-                "date_display": "November 27 & 28",
-                "date": "2026-11-27",
+                "date_display": "December 4 & 5",
+                "date": "2026-12-04",
                 "tag": "Seneca",
-                "title": "Free live music Friday and Saturday at Keowee Brewing",
-                "body": "Keowee Brewing runs live music both nights, rain or shine, like clockwork — the lineup posts to their Facebook events page closer to showtime rather than the website, so check there or ask at the bar.",
-                "note": "Free · 6:30–8:30pm Fri & Sat · Keowee Brewing, 401 E. Main St., Seneca",
-                "url": "https://keoweebrewing.com/events-calendar",
-                "source": "Keowee Brewing"
-            },
-            {
-                "day": "Friday–Sunday",
-                "date_display": "November 27–29",
-                "date": "2026-11-27",
-                "tag": "Salem",
-                "title": "Weekend music and food trucks at Jocassee Valley Brewing",
-                "body": "Closed Thanksgiving Day, Jocassee Valley Brewing reopens Friday at noon with Spalding McIntosh (Caribbean) and Just A Smile's truck, Saturday brings West End Strings and Buns and Bones, and Sunday closes with Jay Maybry (country) and Farm to Fire Fermentery's wood-fired pizza.",
-                "note": "Free to attend · Fri 12–9pm, Sat 9am–9pm, Sun 12–7pm · Jocassee Valley Brewing, Salem",
-                "url": "https://jocasseevalleybrewing.com",
-                "source": "Jocassee Valley Brewing"
-            },
-            {
-                "day": "Saturday",
-                "date_display": "November 28",
-                "date": "2026-11-28",
-                "tag": "Seneca",
-                "title": "Green Saturday holiday market and make-n-take workshops",
-                "body": "The Seneca Treehouse Project's holiday market is free to browse — handmade gifts and vendors — with ticketed make-n-take workshops (charcuterie boards, infused oil rollers, intention candles) and kids' activities alongside it. Check the event page for the workshop schedule and the VIP All Access Pass.",
-                "note": "Market free · workshops ticketed · Seneca Treehouse Project",
+                "title": "Santa at the Alexander Amphitheater",
+                "body": "Santa sets up at Seneca's Alexander Amphitheater two nights running, with free hot chocolate, a holiday train ride, and a light show.",
+                "note": "Free · 6–8:30pm Fri & Sat · Alexander Amphitheater, Seneca",
                 "url": "https://visitoconeesc.com/events/",
                 "source": "Visit Oconee SC"
             },
             {
-                "day": "Sunday",
-                "date_display": "November 29",
-                "date": "2026-11-29",
+                "day": "Friday",
+                "date_display": "December 4",
+                "date": "2026-12-04",
+                "tag": "Seneca",
+                "title": "Oconee County Holiday Market",
+                "body": "Local craft and food vendors set up at the Shaver Recreation Complex for the county's holiday market — a good stop before or after the Alexander Amphitheater Santa visit.",
+                "note": "Free to browse · 11am–6pm · Seneca Shaver Recreation Complex",
+                "url": "https://visitoconeesc.com/events/",
+                "source": "Visit Oconee SC"
+            },
+            {
+                "day": "Saturday",
+                "date_display": "December 5",
+                "date": "2026-12-05",
                 "tag": "Walhalla",
-                "title": "Celtic Angels Christmas 2026",
-                "body": "A Sunday matinee of Irish and Celtic holiday music and dance closes out the weekend at the Walhalla Performing Arts Center.",
-                "note": "$44–$64 · 3:00pm · Walhalla Performing Arts Center",
+                "title": "Sean Dietrich Live at Walhalla PAC",
+                "body": "The Southern humorist and storyteller brings his mix of tales, music, and multi-instrument picking to the Walhalla Performing Arts Center stage.",
+                "note": "$42–$62 · 7:30pm · Walhalla Performing Arts Center",
                 "url": "https://walhallapac.com/events/",
                 "source": "Walhalla Performing Arts Center"
+            },
+            {
+                "day": "Saturday",
+                "date_display": "December 5",
+                "date": "2026-12-05",
+                "tag": "Walhalla",
+                "title": "Christmas on Main and the Walhalla Christmas Parade",
+                "body": "Main Street's shops and restaurants stay open for holiday shopping through the afternoon, then the city's Christmas parade rolls through downtown that evening.",
+                "note": "Free · shopping 10am–5pm, parade in the evening (check site for time) · downtown Walhalla",
+                "url": "https://visitoconeesc.com/events/",
+                "source": "Visit Oconee SC"
+            },
+            {
+                "day": "Saturday",
+                "date_display": "December 5",
+                "date": "2026-12-05",
+                "tag": "Seneca",
+                "title": "Holiday Market at the F.A.R.M. Center",
+                "body": "Food trucks, hayrides, photos with Santa, and kids' activities alongside a local holiday vendor market.",
+                "note": "Check Visit Oconee SC for hours · F.A.R.M. Center",
+                "url": "https://visitoconeesc.com/events/",
+                "source": "Visit Oconee SC"
+            },
+            {
+                "day": "Friday–Sunday",
+                "date_display": "December 4–6",
+                "date": "2026-12-04",
+                "tag": "Salem",
+                "title": "Weekend music and food trucks at Jocassee Valley Brewing",
+                "body": "Jocassee Valley Brewing's weekend lineup runs Willy Hop with Simple Sammies Friday, Fayssou McLean & Brandon Turner with MAJOE'S Filipino food Saturday, and Brackfield Hall with Farm to Fire Fermentery wood-fired pizza Sunday.",
+                "note": "Free to attend · music from 6:30pm Fri & Sat, Sat 9am–9pm, Sun 12–7pm (Fri hours vary — call ahead) · Jocassee Valley Brewing, Salem",
+                "url": "https://jocasseevalleybrewing.com",
+                "source": "Jocassee Valley Brewing"
+            },
+            {
+                "day": "Friday & Saturday",
+                "date_display": "December 4 & 5",
+                "date": "2026-12-04",
+                "tag": "Seneca",
+                "title": "Free live music Friday and Saturday at Keowee Brewing",
+                "body": "Keowee Brewing runs live music both nights, rain or shine — the lineup posts to their Facebook events page closer to showtime rather than the website, so check there or ask at the bar.",
+                "note": "Free · 6:30–8:30pm Fri & Sat · Keowee Brewing, 401 E. Main St., Seneca",
+                "url": "https://keoweebrewing.com/events-calendar",
+                "source": "Keowee Brewing"
             }
         ],
         "plan": [
             {
                 "day": "Friday",
-                "title": "Eat in Walhalla before the Fleetwood Mac tribute",
-                "body": "The show starts at 7:30pm, so grab dinner downtown first — there's plenty within walking distance of the PAC.",
+                "title": "Warm up downtown before the tree lighting",
+                "body": "Grab something hot before the Main Street tree lighting — plenty of spots downtown within an easy walk.",
                 "url": "/eat-and-drink/",
                 "label": "Find a spot to eat & drink →"
             },
             {
                 "day": "Saturday",
-                "title": "Get on the water before the holiday crowds",
-                "body": "Late-November mornings are cold and quiet and the ramps are empty — launch early on Keowee or Jocassee before heading into town for the Treehouse market.",
-                "url": "/boat-ramps/",
-                "label": "Find a ramp →"
+                "title": "Check the lake level before heading into Walhalla",
+                "body": "See where Keowee and Jocassee stand before you spend the day at Christmas on Main, the parade, and the F.A.R.M. Center market.",
+                "url": "/lake-level/",
+                "label": "Check the lake level →"
             },
             {
                 "day": "Sunday",
-                "title": "Check the lake level before the Celtic Angels matinee",
-                "body": "See where Keowee and Jocassee stand before you wrap up the long weekend with the 3pm show in Walhalla.",
-                "url": "/lake-level/",
-                "label": "Check the lake level →"
+                "title": "Find Jocassee Valley Brewing on the map",
+                "body": "Close out the weekend with wood-fired pizza and live music at the Salem brewery — see exactly where it sits on the lake.",
+                "url": "/map/",
+                "label": "Open the map →"
             }
         ],
         "sources": [
             {
-                "label": "Walhalla Performing Arts Center — Events calendar (Rumours: A Fleetwood Mac Tribute, Nov 27, 7:30pm; Celtic Angels Christmas 2026, Nov 29, 3pm — confirmed from the venue's own date/price blocks; several ticket-reseller sites agree on the Nov 27 Rumours date, but always defer to this calendar)",
+                "label": "Walhalla Performing Arts Center — Events calendar (Sean Dietrich Live, Dec 5, 7:30pm, $42–$62 — confirmed from the venue's own date/price blocks)",
                 "url": "https://walhallapac.com/events/"
             },
             {
-                "label": "Visit Oconee SC — Events calendar (Walhalla window decorating contest, Snowing at the Mercantile, Green Saturday market at the Seneca Treehouse Project)",
+                "label": "Visit Oconee SC — Events calendar (Main Street Christmas Tree Lighting, Santa at the Alexander Amphitheater, Oconee County Holiday Market, Christmas on Main, Walhalla Christmas Parade, Holiday Market at the F.A.R.M. Center)",
                 "url": "https://visitoconeesc.com/events/"
             },
             {
-                "label": "Seneca Treehouse Project — Green Saturday Make-n-Take Workshops & Holiday Market details",
-                "url": "https://treehousetradeschool.com/events"
-            },
-            {
-                "label": "Keowee Brewing — Events (free live music Fri & Sat, lineup posted on Facebook)",
-                "url": "https://keoweebrewing.com/events-calendar"
-            },
-            {
-                "label": "Jocassee Valley Brewing — weekly lineup and Thanksgiving-week hours",
+                "label": "Jocassee Valley Brewing — weekly lineup (Willy Hop Fri, Fayssou McLean & Brandon Turner Sat, Brackfield Hall Sun)",
                 "url": "https://jocasseevalleybrewing.com/"
             },
             {
-                "label": "Jocassee Lake Tours — no Family Adventure Camp or special tours confirmed for this weekend; site shows Cool Season hours (Oct 1–Apr 30), so the camp appears to be off for the season",
+                "label": "Keowee Brewing — Events (free live music Fri & Sat, lineup posted on Facebook; venue site unreachable this week, so no artist named)",
+                "url": "https://keoweebrewing.com/events-calendar"
+            },
+            {
+                "label": "Jocassee Lake Tours — Cool Season hours (Oct 1–Apr 30), Tue–Sat 10am–4pm, closed Sun & Mon; no Family Adventure Camp or special tours confirmed for this weekend",
                 "url": "https://jocasseelaketours.com"
             },
             {
