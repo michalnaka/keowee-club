@@ -15,7 +15,7 @@
                 "tag": "Walhalla",
                 "title": "Black Jacket Symphony Presents KISS \"Destroyer\"",
                 "body": "Black Jacket Symphony's KISS \"Destroyer\" show comes to the Walhalla PAC stage. The venue's own calendar confirms a Friday 7:30pm show but doesn't print the title next to it. The KISS billing comes from Visit Oconee's listing.",
-                "note": "7:30pm · Walhalla Performing Arts Center · ticket price not posted on the venue page",
+                "note": "7:30pm · Walhalla Performing Arts Center, 101 E. North Broad St., Walhalla · ticket price not posted on the venue page (box office 864-638-5277)",
                 "url": "https://walhallapac.com/events/",
                 "source": "Walhalla Performing Arts Center"
             },
@@ -81,7 +81,7 @@
                 "tag": "Seneca",
                 "title": "Christmas at the Cove + lighted boat parade",
                 "body": "Santa is in the South Cove park store from 5pm. At 6pm Captain Charles leads the Christmas boat parade on Lake Keowee. You can watch from shore or bring your own boat, no sign-up needed, with lineup at 5:30 at the South Cove ramp. Jacob Holcombe and Hannah Macijewski play in the Recreation building, with hot chocolate while it lasts.",
-                "note": "Free · Santa 5pm, parade 6pm · South Cove County Park, 1099 South Cove Rd., Seneca",
+                "note": "Free · 5–6:30pm · Santa 5pm, boat lineup 5:30pm, parade 6pm · launching? arrive before 5:30 · South Cove County Park, 1099 South Cove Rd., Seneca",
                 "url": "https://www.eventbrite.com/e/christmas-at-the-cove-tickets-2004665380116",
                 "source": "South Cove County Park (Eventbrite)"
             },
@@ -119,14 +119,14 @@
             {
                 "day": "Saturday",
                 "title": "Join the boat parade from South Cove",
-                "body": "Anyone can join the Christmas boat parade without signing up. Lineup is 5:30pm at the South Cove ramp, so check the ramp before you string lights on the pontoon. On a December evening it's dark and cold by six, so bring nav lights and layers.",
+                "body": "Anyone can join the Christmas boat parade without signing up. Lineup is 5:30pm at the South Cove ramp, so arrive before then if you're launching. The NWS forecast (issued Dec 8) calls for a sunny Saturday near 55 and a low around 32 that night, so bring nav lights and real layers.",
                 "url": "/boat-ramps/",
                 "label": "See the boat ramps →"
             },
             {
                 "day": "Sunday",
                 "title": "Check the water before a winter lake day",
-                "body": "If you're headed to Devils Fork, note that the Oconee Bell Trail is closed for maintenance until December 26. Check the lake level before you launch.",
+                "body": "NWS gives Sunday a 40% chance of rain with a high near 57, then rain Sunday night (90%). If you're headed to Devils Fork, the Oconee Bell Trail is closed for maintenance until December 26. Check the lake level before you launch.",
                 "url": "/lake-level/",
                 "label": "Check the lake level →"
             }
@@ -157,7 +157,7 @@
                 "url": "https://keoweebrewing.com/events-calendar"
             },
             {
-                "label": "Jocassee Valley Brewing — weekly lineup (posted only through Dec 6 as of publish, so no bands or trucks named)",
+                "label": "Jocassee Valley Brewing — weekly lineup (posted only through Dec 6 as of publish, and the site returned errors when rechecked, so no bands or trucks are named)",
                 "url": "https://jocasseevalleybrewing.com/"
             },
             {
@@ -177,7 +177,7 @@
                 "url": "https://seneca.sc.us/government/departments/events-and-happenings/jazz-on-the-alley"
             },
             {
-                "label": "National Weather Service — Lake Keowee forecast",
+                "label": "National Weather Service — Lake Keowee point forecast, issued 1:23pm Dec 8 (Fri night low ~27, Sat night ~32, rain Sun night 90%)",
                 "url": "https://forecast.weather.gov/MapClick.php?lat=34.85&lon=-82.93"
             }
         ]
