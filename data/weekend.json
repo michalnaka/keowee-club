@@ -1,28 +1,17 @@
 {
     "edition": {
-        "start": "2026-12-04",
-        "end": "2026-12-06",
-        "date_display": "December 4–6",
-        "updated": "2026-12-01",
-        "updated_display": "December 1, 2026",
+        "start": "2026-12-11",
+        "end": "2026-12-13",
+        "date_display": "December 11–13",
+        "updated": "2026-12-08",
+        "updated_display": "December 8, 2026",
         "title": "This weekend on Keowee + Jocassee",
-        "dek": "The holidays land all at once: Walhalla lights its Main Street tree Friday and runs Christmas on Main and its evening parade Saturday, Seneca brings Santa to the Alexander Amphitheater both nights, storyteller Sean Dietrich plays the Walhalla PAC Saturday, and the lakeside breweries keep their usual weekend music and food trucks going.",
+        "dek": "Black Jacket Symphony brings KISS's Destroyer to the Walhalla PAC Friday night, Santa holds down Seneca's Alexander Amphitheater Friday and Saturday, South Cove County Park lights up its Christmas boat parade on the lake Saturday evening, downtown Walhalla gets fake snow at the Mercantile and cookies at the Depot Sunday, and the lakeside breweries keep their usual weekend music going.",
         "events": [
             {
-                "day": "Friday",
-                "date_display": "December 4",
-                "date": "2026-12-04",
-                "tag": "Walhalla",
-                "title": "Walhalla Main Street Christmas Tree Lighting",
-                "body": "Downtown Walhalla lights its Main Street Christmas tree with live music and seasonal treats, kicking off the town's holiday weekend.",
-                "note": "Free · downtown Walhalla, check site for time",
-                "url": "https://visitoconeesc.com/events/",
-                "source": "Visit Oconee SC"
-            },
-            {
                 "day": "Friday & Saturday",
-                "date_display": "December 4 & 5",
-                "date": "2026-12-04",
+                "date_display": "December 11 & 12",
+                "date": "2026-12-11",
                 "tag": "Seneca",
                 "title": "Santa at the Alexander Amphitheater",
                 "body": "Santa sets up at Seneca's Alexander Amphitheater two nights running, with free hot chocolate, a holiday train ride, and a light show.",
@@ -32,110 +21,132 @@
             },
             {
                 "day": "Friday",
-                "date_display": "December 4",
-                "date": "2026-12-04",
-                "tag": "Seneca",
-                "title": "Oconee County Holiday Market",
-                "body": "Local craft and food vendors set up at the Shaver Recreation Complex for the county's holiday market — a good stop before or after the Alexander Amphitheater Santa visit.",
-                "note": "Free to browse · 11am–6pm · Seneca Shaver Recreation Complex",
-                "url": "https://visitoconeesc.com/events/",
-                "source": "Visit Oconee SC"
-            },
-            {
-                "day": "Saturday",
-                "date_display": "December 5",
-                "date": "2026-12-05",
+                "date_display": "December 11",
+                "date": "2026-12-11",
                 "tag": "Walhalla",
-                "title": "Sean Dietrich Live at Walhalla PAC",
-                "body": "The Southern humorist and storyteller brings his mix of tales, music, and multi-instrument picking to the Walhalla Performing Arts Center stage.",
-                "note": "$42–$62 · 7:30pm · Walhalla Performing Arts Center",
+                "title": "Black Jacket Symphony Presents KISS \"Destroyer\"",
+                "body": "The touring tribute act recreates KISS's Destroyer album front to back on the Walhalla PAC stage.",
+                "note": "7:30pm · Walhalla Performing Arts Center · check site for ticket price",
                 "url": "https://walhallapac.com/events/",
                 "source": "Walhalla Performing Arts Center"
             },
             {
-                "day": "Saturday",
-                "date_display": "December 5",
-                "date": "2026-12-05",
-                "tag": "Walhalla",
-                "title": "Christmas on Main and the Walhalla Christmas Parade",
-                "body": "Main Street's shops and restaurants stay open for holiday shopping through the afternoon, then the city's Christmas parade rolls through downtown that evening.",
-                "note": "Free · shopping 10am–5pm, parade in the evening (check site for time) · downtown Walhalla",
-                "url": "https://visitoconeesc.com/events/",
-                "source": "Visit Oconee SC"
-            },
-            {
-                "day": "Saturday",
-                "date_display": "December 5",
-                "date": "2026-12-05",
+                "day": "Friday",
+                "date_display": "December 11",
+                "date": "2026-12-11",
                 "tag": "Seneca",
-                "title": "Holiday Market at the F.A.R.M. Center",
-                "body": "Food trucks, hayrides, photos with Santa, and kids' activities alongside a local holiday vendor market.",
-                "note": "Check Visit Oconee SC for hours · F.A.R.M. Center",
+                "title": "Oconee County Veterans Christmas Drop-In",
+                "body": "The Oconee County Veterans Affairs Office hosts a holiday drop-in for local veterans and their families.",
+                "note": "Check Visit Oconee SC for time and location",
                 "url": "https://visitoconeesc.com/events/",
                 "source": "Visit Oconee SC"
             },
             {
-                "day": "Friday–Sunday",
-                "date_display": "December 4–6",
-                "date": "2026-12-04",
-                "tag": "Salem",
-                "title": "Weekend music and food trucks at Jocassee Valley Brewing",
-                "body": "Jocassee Valley Brewing's weekend lineup runs Willy Hop with Simple Sammies Friday, Fayssou McLean & Brandon Turner with MAJOE'S Filipino food Saturday, and Brackfield Hall with Farm to Fire Fermentery wood-fired pizza Sunday.",
-                "note": "Free to attend · music from 6:30pm Fri & Sat, Sat 9am–9pm, Sun 12–7pm (Fri hours vary — call ahead) · Jocassee Valley Brewing, Salem",
-                "url": "https://jocasseevalleybrewing.com",
-                "source": "Jocassee Valley Brewing"
+                "day": "Saturday",
+                "date_display": "December 12",
+                "date": "2026-12-12",
+                "tag": "Long Creek",
+                "title": "Christmas on the Farm 2026",
+                "body": "Local vendors set up for holiday shopping out in Long Creek, with live music and food and drink alongside the market.",
+                "note": "Check Visit Oconee SC for time · Long Creek",
+                "url": "https://visitoconeesc.com/events/",
+                "source": "Visit Oconee SC"
+            },
+            {
+                "day": "Saturday",
+                "date_display": "December 12",
+                "date": "2026-12-12",
+                "tag": "Seneca",
+                "title": "Christmas at the Cove",
+                "body": "South Cove County Park on Lake Keowee runs a holiday program followed by a lighted Christmas boat parade on the water, with live music.",
+                "note": "Program 5pm, boat parade 6pm · South Cove County Park, Seneca",
+                "url": "https://visitoconeesc.com/events/",
+                "source": "Visit Oconee SC"
+            },
+            {
+                "day": "Saturday",
+                "date_display": "December 12",
+                "date": "2026-12-12",
+                "tag": "Walhalla",
+                "title": "It's Snowing at the Mercantile",
+                "body": "300 Main in downtown Walhalla makes it snow for a half hour, with giveaways and in-store specials.",
+                "note": "Free · 1–1:30pm · 300 Main, Walhalla",
+                "url": "https://visitoconeesc.com/events/",
+                "source": "Visit Oconee SC"
+            },
+            {
+                "day": "Sunday",
+                "date_display": "December 13",
+                "date": "2026-12-13",
+                "tag": "Walhalla",
+                "title": "Cookies with Santa at the Walhalla Depot",
+                "body": "The historic Walhalla Depot hosts Santa with holiday cookies and seasonal cheer.",
+                "note": "Check Visit Oconee SC for time · Walhalla Depot",
+                "url": "https://visitoconeesc.com/events/",
+                "source": "Visit Oconee SC"
             },
             {
                 "day": "Friday & Saturday",
-                "date_display": "December 4 & 5",
-                "date": "2026-12-04",
+                "date_display": "December 11 & 12",
+                "date": "2026-12-11",
                 "tag": "Seneca",
                 "title": "Free live music Friday and Saturday at Keowee Brewing",
                 "body": "Keowee Brewing runs live music both nights, rain or shine — the lineup posts to their Facebook events page closer to showtime rather than the website, so check there or ask at the bar.",
                 "note": "Free · 6:30–8:30pm Fri & Sat · Keowee Brewing, 401 E. Main St., Seneca",
                 "url": "https://keoweebrewing.com/events-calendar",
                 "source": "Keowee Brewing"
+            },
+            {
+                "day": "Friday & Saturday",
+                "date_display": "December 11 & 12",
+                "date": "2026-12-11",
+                "tag": "Salem",
+                "title": "Weekend music and food trucks at Jocassee Valley Brewing",
+                "body": "Jocassee Valley Brewing keeps its usual weekend lineup going — live music and food trucks Friday and Saturday — but hadn't posted this week's bands and trucks as of this writing, so check their calendar for who's playing.",
+                "note": "Free to attend · check calendar for hours and lineup · Jocassee Valley Brewing, Salem",
+                "url": "https://jocasseevalleybrewing.com",
+                "source": "Jocassee Valley Brewing"
             }
         ],
         "plan": [
             {
                 "day": "Friday",
-                "title": "Warm up downtown before the tree lighting",
-                "body": "Grab something hot before the Main Street tree lighting — plenty of spots downtown within an easy walk.",
+                "title": "Eat downtown before Black Jacket Symphony",
+                "body": "Grab dinner before the KISS tribute show at Walhalla PAC — plenty of spots on Main Street within an easy walk.",
                 "url": "/eat-and-drink/",
                 "label": "Find a spot to eat & drink →"
             },
             {
                 "day": "Saturday",
-                "title": "Check the lake level before heading into Walhalla",
-                "body": "See where Keowee and Jocassee stand before you spend the day at Christmas on Main, the parade, and the F.A.R.M. Center market.",
-                "url": "/lake-level/",
-                "label": "Check the lake level →"
+                "title": "Find South Cove County Park on the map",
+                "body": "See exactly where South Cove County Park sits on Lake Keowee before the Christmas boat parade Saturday evening.",
+                "url": "/map/",
+                "label": "Open the map →"
             },
             {
                 "day": "Sunday",
-                "title": "Find Jocassee Valley Brewing on the map",
-                "body": "Close out the weekend with wood-fired pizza and live music at the Salem brewery — see exactly where it sits on the lake.",
-                "url": "/map/",
-                "label": "Open the map →"
+                "title": "Check the lake level before you head to Walhalla",
+                "body": "See where Keowee and Jocassee stand before Cookies with Santa at the Depot.",
+                "url": "/lake-level/",
+                "label": "Check the lake level →"
             }
         ],
         "sources": [
             {
-                "label": "Walhalla Performing Arts Center — Events calendar (Sean Dietrich Live, Dec 5, 7:30pm, $42–$62 — confirmed from the venue's own date/price blocks)",
+                "label": "Walhalla Performing Arts Center — Events calendar (Black Jacket Symphony Presents KISS \"Destroyer\", Dec 11, 7:30pm — date and time confirmed from the venue's own page; no ticket price shown)",
                 "url": "https://walhallapac.com/events/"
             },
             {
-                "label": "Visit Oconee SC — Events calendar (Main Street Christmas Tree Lighting, Santa at the Alexander Amphitheater, Oconee County Holiday Market, Christmas on Main, Walhalla Christmas Parade, Holiday Market at the F.A.R.M. Center)",
+                "label": "Visit Oconee SC — Events calendar (Santa at the Alexander Amphitheater, Oconee County Veterans Christmas Drop-In, Christmas on the Farm 2026, Christmas at the Cove, It's Snowing at the Mercantile, Cookies with Santa at the Walhalla Depot)",
                 "url": "https://visitoconeesc.com/events/"
             },
             {
-                "label": "Jocassee Valley Brewing — weekly lineup (Willy Hop Fri, Fayssou McLean & Brandon Turner Sat, Brackfield Hall Sun)",
-                "url": "https://jocasseevalleybrewing.com/"
+                "label": "Keowee Brewing — Events (free live music Fri & Sat; lineup posted to Facebook closer to showtime, so no artist named here)",
+                "url": "https://keoweebrewing.com/events-calendar"
             },
             {
-                "label": "Keowee Brewing — Events (free live music Fri & Sat, lineup posted on Facebook; venue site unreachable this week, so no artist named)",
-                "url": "https://keoweebrewing.com/events-calendar"
+                "label": "Jocassee Valley Brewing — weekly lineup page (calendar only published through Dec 6 as of this writing; no specific Dec 11–12 bands or trucks confirmed, so none named)",
+                "url": "https://jocasseevalleybrewing.com/"
             },
             {
                 "label": "Jocassee Lake Tours — Cool Season hours (Oct 1–Apr 30), Tue–Sat 10am–4pm, closed Sun & Mon; no Family Adventure Camp or special tours confirmed for this weekend",
