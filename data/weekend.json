@@ -6,27 +6,16 @@
         "updated": "2026-12-08",
         "updated_display": "December 8, 2026",
         "title": "This weekend on Keowee + Jocassee",
-        "dek": "Black Jacket Symphony brings KISS's Destroyer to the Walhalla PAC Friday night, Santa holds down Seneca's Alexander Amphitheater Friday and Saturday, South Cove County Park lights up its Christmas boat parade on the lake Saturday evening, downtown Walhalla gets fake snow at the Mercantile and cookies at the Depot Sunday, and the lakeside breweries keep their usual weekend music going.",
+        "dek": "Christmas at the Cove puts Santa and a lighted boat parade on Lake Keowee Saturday evening. Black Jacket Symphony brings KISS's Destroyer to the Walhalla PAC Friday, and Pickens holds its Appalachian Christmas parade the same night. Pendleton's Christkindlmarkt runs Friday and Saturday, and Keowee Brewing has named acts both nights, then a pets-with-Santa fundraiser on Sunday.",
         "events": [
-            {
-                "day": "Friday & Saturday",
-                "date_display": "December 11 & 12",
-                "date": "2026-12-11",
-                "tag": "Seneca",
-                "title": "Santa at the Alexander Amphitheater",
-                "body": "Santa sets up at Seneca's Alexander Amphitheater two nights running, with free hot chocolate, a holiday train ride, and a light show.",
-                "note": "Free · 6–8:30pm Fri & Sat · Alexander Amphitheater, Seneca",
-                "url": "https://visitoconeesc.com/events/",
-                "source": "Visit Oconee SC"
-            },
             {
                 "day": "Friday",
                 "date_display": "December 11",
                 "date": "2026-12-11",
                 "tag": "Walhalla",
                 "title": "Black Jacket Symphony Presents KISS \"Destroyer\"",
-                "body": "The touring tribute act recreates KISS's Destroyer album front to back on the Walhalla PAC stage.",
-                "note": "7:30pm · Walhalla Performing Arts Center · check site for ticket price",
+                "body": "Black Jacket Symphony's KISS \"Destroyer\" show comes to the Walhalla PAC stage. The venue's own calendar confirms a Friday 7:30pm show but doesn't print the title next to it. The KISS billing comes from Visit Oconee's listing.",
+                "note": "7:30pm · Walhalla Performing Arts Center · ticket price not posted on the venue page",
                 "url": "https://walhallapac.com/events/",
                 "source": "Walhalla Performing Arts Center"
             },
@@ -34,66 +23,77 @@
                 "day": "Friday",
                 "date_display": "December 11",
                 "date": "2026-12-11",
-                "tag": "Seneca",
-                "title": "Oconee County Veterans Christmas Drop-In",
-                "body": "The Oconee County Veterans Affairs Office hosts a holiday drop-in for local veterans and their families.",
-                "note": "Check Visit Oconee SC for time and location",
-                "url": "https://visitoconeesc.com/events/",
-                "source": "Visit Oconee SC"
+                "tag": "Pickens",
+                "title": "Pickens Christmas Parade: An Appalachian Christmas",
+                "body": "Pickens runs its Christmas parade down Main Street on Friday night, with \"An Appalachian Christmas\" as this year's theme.",
+                "note": "7–8pm · Main St., Pickens · route and rain date not posted",
+                "url": "https://cityofpickens.com/event/pickens-christmas-parade/",
+                "source": "City of Pickens"
             },
             {
-                "day": "Saturday",
-                "date_display": "December 12",
-                "date": "2026-12-12",
-                "tag": "Long Creek",
-                "title": "Christmas on the Farm 2026",
-                "body": "Local vendors set up for holiday shopping out in Long Creek, with live music and food and drink alongside the market.",
-                "note": "Check Visit Oconee SC for time · Long Creek",
-                "url": "https://visitoconeesc.com/events/",
-                "source": "Visit Oconee SC"
-            },
-            {
-                "day": "Saturday",
-                "date_display": "December 12",
-                "date": "2026-12-12",
-                "tag": "Seneca",
-                "title": "Christmas at the Cove",
-                "body": "South Cove County Park on Lake Keowee runs a holiday program followed by a lighted Christmas boat parade on the water, with live music.",
-                "note": "Program 5pm, boat parade 6pm · South Cove County Park, Seneca",
-                "url": "https://visitoconeesc.com/events/",
-                "source": "Visit Oconee SC"
-            },
-            {
-                "day": "Saturday",
-                "date_display": "December 12",
-                "date": "2026-12-12",
-                "tag": "Walhalla",
-                "title": "It's Snowing at the Mercantile",
-                "body": "300 Main in downtown Walhalla makes it snow for a half hour, with giveaways and in-store specials.",
-                "note": "Free · 1–1:30pm · 300 Main, Walhalla",
-                "url": "https://visitoconeesc.com/events/",
-                "source": "Visit Oconee SC"
-            },
-            {
-                "day": "Sunday",
-                "date_display": "December 13",
-                "date": "2026-12-13",
-                "tag": "Walhalla",
-                "title": "Cookies with Santa at the Walhalla Depot",
-                "body": "The historic Walhalla Depot hosts Santa with holiday cookies and seasonal cheer.",
-                "note": "Check Visit Oconee SC for time · Walhalla Depot",
-                "url": "https://visitoconeesc.com/events/",
-                "source": "Visit Oconee SC"
+                "day": "Friday & Saturday",
+                "date_display": "December 11 & 12",
+                "date": "2026-12-11",
+                "tag": "Pendleton",
+                "title": "Christkindlmarkt in Pendleton",
+                "body": "This is the last weekend of Pendleton's Christkindlmarkt. The town's events list also shows Santa photos at the Guardhouse during market hours.",
+                "note": "Free · 4–8pm Fri & Sat · Santa photos 4:30–7:30pm · market location not stated on the town page",
+                "url": "https://www.townofpendleton.org/Events-directory/Christkindlmarkt-2026",
+                "source": "Town of Pendleton"
             },
             {
                 "day": "Friday & Saturday",
                 "date_display": "December 11 & 12",
                 "date": "2026-12-11",
                 "tag": "Seneca",
-                "title": "Free live music Friday and Saturday at Keowee Brewing",
-                "body": "Keowee Brewing runs live music both nights, rain or shine — the lineup posts to their Facebook events page closer to showtime rather than the website, so check there or ask at the bar.",
-                "note": "Free · 6:30–8:30pm Fri & Sat · Keowee Brewing, 401 E. Main St., Seneca",
+                "title": "Live music at Keowee Brewing: Andrew Crocker, then Clay Johnson",
+                "body": "The brewery's own calendar names both acts this week: Andrew Crocker on Friday and Clay Johnson on Saturday, on the usual early-evening slot.",
+                "note": "6:30–8:30pm Fri & Sat · cover not listed on the calendar · Keowee Brewing, 401 E. Main St., Seneca",
                 "url": "https://keoweebrewing.com/events-calendar",
+                "source": "Keowee Brewing"
+            },
+            {
+                "day": "Saturday",
+                "date_display": "December 12",
+                "date": "2026-12-12",
+                "tag": "Pickens",
+                "title": "Woodland Foraging Walk at Hagood Mill",
+                "body": "A guided morning foraging walk at Hagood Mill, if you'd rather spend a winter Saturday outside.",
+                "note": "$50 · 10am–12:30pm · Hagood Mill, 138 Hagood Mill Rd., Pickens",
+                "url": "https://cityofpickens.com/event/woodland-foraging-walk-december-12-2026/",
+                "source": "City of Pickens"
+            },
+            {
+                "day": "Saturday",
+                "date_display": "December 12",
+                "date": "2026-12-12",
+                "tag": "Long Creek",
+                "title": "Christmas on the Farm at Chattooga Belle Farm",
+                "body": "Chattooga Belle's annual holiday market brings local vendors, the Belly Busters food wagon, live music, lunch specials from Belle's Bistro, a hot cocoa bar and warm apple cider.",
+                "note": "11am–3pm · 454 Damascus Church Rd., Long Creek · admission price not posted (farm: 864-647-9768)",
+                "url": "https://www.chattoogabellefarm.com/event-details/christmas-on-the-farm-2026",
+                "source": "Chattooga Belle Farm"
+            },
+            {
+                "day": "Saturday",
+                "date_display": "December 12",
+                "date": "2026-12-12",
+                "tag": "Seneca",
+                "title": "Christmas at the Cove + lighted boat parade",
+                "body": "Santa is in the South Cove park store from 5pm. At 6pm Captain Charles leads the Christmas boat parade on Lake Keowee. You can watch from shore or bring your own boat, no sign-up needed, with lineup at 5:30 at the South Cove ramp. Jacob Holcombe and Hannah Macijewski play in the Recreation building, with hot chocolate while it lasts.",
+                "note": "Free · Santa 5pm, parade 6pm · South Cove County Park, 1099 South Cove Rd., Seneca",
+                "url": "https://www.eventbrite.com/e/christmas-at-the-cove-tickets-2004665380116",
+                "source": "South Cove County Park (Eventbrite)"
+            },
+            {
+                "day": "Sunday",
+                "date_display": "December 13",
+                "date": "2026-12-13",
+                "tag": "Seneca",
+                "title": "Pet pictures with Santa for the Oconee Humane Society",
+                "body": "Bring your dog to Keowee Brewing for a photo with Santa. Photos are donation-based, and adoptable dogs will be on hand looking for a home for the holidays.",
+                "note": "Donation-based · 2–4pm · Keowee Brewing, 401 E. Main St., Seneca",
+                "url": "https://keoweebrewing.com/events-calendar/pictures-with-santa-oconee-humane-society-fundraiser",
                 "source": "Keowee Brewing"
             },
             {
@@ -101,9 +101,9 @@
                 "date_display": "December 11 & 12",
                 "date": "2026-12-11",
                 "tag": "Salem",
-                "title": "Weekend music and food trucks at Jocassee Valley Brewing",
-                "body": "Jocassee Valley Brewing keeps its usual weekend lineup going — live music and food trucks Friday and Saturday — but hadn't posted this week's bands and trucks as of this writing, so check their calendar for who's playing.",
-                "note": "Free to attend · check calendar for hours and lineup · Jocassee Valley Brewing, Salem",
+                "title": "Weekend at Jocassee Valley Brewing",
+                "body": "Jocassee Valley Brewing usually lines up music and food trucks on weekends, but its schedule only ran through December 6 as of publish. This weekend's bands and trucks weren't posted, so check their page or call before you drive up.",
+                "note": "Lineup not posted as of publish · open Wed–Sat 9am–9pm, Sun 12–7pm per their site · 13412 N. Hwy 11, Salem · 864-873-0048",
                 "url": "https://jocasseevalleybrewing.com",
                 "source": "Jocassee Valley Brewing"
             }
@@ -111,46 +111,70 @@
         "plan": [
             {
                 "day": "Friday",
-                "title": "Eat downtown before Black Jacket Symphony",
-                "body": "Grab dinner before the KISS tribute show at Walhalla PAC — plenty of spots on Main Street within an easy walk.",
+                "title": "Eat downtown before the Walhalla PAC show",
+                "body": "The KISS tribute starts at 7:30, so get to Main Street early and have dinner within walking distance of the theater.",
                 "url": "/eat-and-drink/",
                 "label": "Find a spot to eat & drink →"
             },
             {
                 "day": "Saturday",
-                "title": "Find South Cove County Park on the map",
-                "body": "See exactly where South Cove County Park sits on Lake Keowee before the Christmas boat parade Saturday evening.",
-                "url": "/map/",
-                "label": "Open the map →"
+                "title": "Join the boat parade from South Cove",
+                "body": "Anyone can join the Christmas boat parade without signing up. Lineup is 5:30pm at the South Cove ramp, so check the ramp before you string lights on the pontoon. On a December evening it's dark and cold by six, so bring nav lights and layers.",
+                "url": "/boat-ramps/",
+                "label": "See the boat ramps →"
             },
             {
                 "day": "Sunday",
-                "title": "Check the lake level before you head to Walhalla",
-                "body": "See where Keowee and Jocassee stand before Cookies with Santa at the Depot.",
+                "title": "Check the water before a winter lake day",
+                "body": "If you're headed to Devils Fork, note that the Oconee Bell Trail is closed for maintenance until December 26. Check the lake level before you launch.",
                 "url": "/lake-level/",
                 "label": "Check the lake level →"
             }
         ],
         "sources": [
             {
-                "label": "Walhalla Performing Arts Center — Events calendar (Black Jacket Symphony Presents KISS \"Destroyer\", Dec 11, 7:30pm — date and time confirmed from the venue's own page; no ticket price shown)",
+                "label": "Walhalla Performing Arts Center — Events calendar (Fri Dec 11, 7:30pm show confirmed. The venue page shows no title or ticket price for that date. The KISS \"Destroyer\" billing comes from Visit Oconee)",
                 "url": "https://walhallapac.com/events/"
             },
             {
-                "label": "Visit Oconee SC — Events calendar (Santa at the Alexander Amphitheater, Oconee County Veterans Christmas Drop-In, Christmas on the Farm 2026, Christmas at the Cove, It's Snowing at the Mercantile, Cookies with Santa at the Walhalla Depot)",
-                "url": "https://visitoconeesc.com/events/"
+                "label": "City of Pickens — Events (Christmas Parade Dec 11 7–8pm. Woodland Foraging Walk Dec 12, $50. No route or rain date posted for the parade)",
+                "url": "https://cityofpickens.com/event/pickens-christmas-parade/"
             },
             {
-                "label": "Keowee Brewing — Events (free live music Fri & Sat; lineup posted to Facebook closer to showtime, so no artist named here)",
+                "label": "Town of Pendleton — Christkindlmarkt 2026 (free, 4–8pm Fri & Sat. No market venue stated)",
+                "url": "https://www.townofpendleton.org/Events-directory/Christkindlmarkt-2026"
+            },
+            {
+                "label": "South Cove County Park — Christmas at the Cove on Eventbrite (free. Santa 5pm, boat parade 6pm, lineup 5:30pm)",
+                "url": "https://www.eventbrite.com/e/christmas-at-the-cove-tickets-2004665380116"
+            },
+            {
+                "label": "Chattooga Belle Farm — Christmas on the Farm 2026 (11am–3pm. No price posted)",
+                "url": "https://www.chattoogabellefarm.com/event-details/christmas-on-the-farm-2026"
+            },
+            {
+                "label": "Keowee Brewing — Events calendar (Andrew Crocker Fri, Clay Johnson Sat, both 6:30–8:30pm. Pet pictures with Santa Sun 2–4pm, donation-based. The calendar doesn't state a cover charge)",
                 "url": "https://keoweebrewing.com/events-calendar"
             },
             {
-                "label": "Jocassee Valley Brewing — weekly lineup page (calendar only published through Dec 6 as of this writing; no specific Dec 11–12 bands or trucks confirmed, so none named)",
+                "label": "Jocassee Valley Brewing — weekly lineup (posted only through Dec 6 as of publish, so no bands or trucks named)",
                 "url": "https://jocasseevalleybrewing.com/"
             },
             {
-                "label": "Jocassee Lake Tours — Cool Season hours (Oct 1–Apr 30), Tue–Sat 10am–4pm, closed Sun & Mon; no Family Adventure Camp or special tours confirmed for this weekend",
+                "label": "SC State Parks — Devils Fork (Oconee Bell Trail closed for maintenance, reopening Dec 26)",
+                "url": "https://southcarolinaparks.com/devils-fork"
+            },
+            {
+                "label": "Jocassee Lake Tours — Cool Season hours (Oct 1–Apr 30), Tue–Sat 10am–4pm, closed Sun & Mon. No special tours listed for this weekend",
                 "url": "https://jocasseelaketours.com"
+            },
+            {
+                "label": "Left out because no primary page confirmed them: Santa at the Alexander Amphitheater (on Visit Oconee only, not on Seneca's city pages), It's Snowing at the Mercantile (on Visit Oconee only; the shop's site doesn't mention it and its Facebook can't be read), Cookies with Santa (Walhalla's own page shows the 2025 Depot date; the 2026 listing moves it to the Community Center with no readable date), and the Veterans Christmas Drop-In (only a 2025 listing exists). Walhalla's Frosty's Night Ride at Stumphouse is canceled this year.",
+                "url": "https://visitoconeesc.com/events/"
+            },
+            {
+                "label": "Not checked this week: Seneca Treehouse Project (site unreachable from our network), Duke Energy World of Energy (page blocked our request), City of Clemson calendar (server error). Jazz on the Alley is out of season.",
+                "url": "https://seneca.sc.us/government/departments/events-and-happenings/jazz-on-the-alley"
             },
             {
                 "label": "National Weather Service — Lake Keowee forecast",
