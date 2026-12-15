@@ -1,109 +1,98 @@
 {
     "edition": {
-        "start": "2026-12-11",
-        "end": "2026-12-13",
-        "date_display": "December 11–13",
-        "updated": "2026-12-08",
-        "updated_display": "December 8, 2026",
+        "start": "2026-12-18",
+        "end": "2026-12-20",
+        "date_display": "December 18–20",
+        "updated": "2026-12-15",
+        "updated_display": "December 15, 2026",
         "title": "This weekend on Keowee + Jocassee",
-        "dek": "Christmas at the Cove puts Santa and a lighted boat parade on Lake Keowee Saturday evening. Black Jacket Symphony brings KISS's Destroyer to the Walhalla PAC Friday, and Pickens holds its Appalachian Christmas parade the same night. Pendleton's Christkindlmarkt runs Friday and Saturday, and Keowee Brewing has named acts both nights, then a pets-with-Santa fundraiser on Sunday.",
+        "dek": "The Seneca Center for the Arts opens Saturday with The Nutcracker and a gala. Up the road, Hagood Mill fills Saturday with its Celtic Christmas and offers winter foraging and mushroom classes on Sunday. Both breweries have named acts all weekend.",
         "events": [
             {
                 "day": "Friday",
-                "date_display": "December 11",
-                "date": "2026-12-11",
-                "tag": "Walhalla",
-                "title": "Black Jacket Symphony Presents KISS \"Destroyer\"",
-                "body": "Black Jacket Symphony's KISS \"Destroyer\" show comes to the Walhalla PAC stage. The venue's own calendar confirms a Friday 7:30pm show but doesn't print the title next to it. The KISS billing comes from Visit Oconee's listing.",
-                "note": "7:30pm · Walhalla Performing Arts Center, 101 E. North Broad St., Walhalla · ticket price not posted on the venue page (box office 864-638-5277)",
-                "url": "https://walhallapac.com/events/",
-                "source": "Walhalla Performing Arts Center"
+                "date_display": "December 18",
+                "date": "2026-12-18",
+                "tag": "Clemson",
+                "title": "Friday Garden Foray at the SC Botanical Garden",
+                "body": "Naturalist James Wilkins leads a roughly 90-minute winter walk through a different corner of the garden, looking at native plants and what they're doing this time of year. Binoculars welcome; registration is required.",
+                "note": "$10 per person · 10–11:30am · South Carolina Botanical Garden, Clemson · register through Eventbrite",
+                "url": "https://www.eventbrite.com/e/friday-garden-forays-fall-2026-tickets-1993850543649",
+                "source": "SC Botanical Garden (Eventbrite)"
             },
             {
                 "day": "Friday",
-                "date_display": "December 11",
-                "date": "2026-12-11",
+                "date_display": "December 18",
+                "date": "2026-12-18",
                 "tag": "Pickens",
-                "title": "Pickens Christmas Parade: An Appalachian Christmas",
-                "body": "Pickens runs its Christmas parade down Main Street on Friday night, with \"An Appalachian Christmas\" as this year's theme.",
-                "note": "7–8pm · Main St., Pickens · route and rain date not posted",
-                "url": "https://cityofpickens.com/event/pickens-christmas-parade/",
+                "title": "Christmas Par 3 Scramble at Pickens Golf Club",
+                "body": "A four-player scramble on the Par 3 course with a best-dressed Christmas team contest. Ugly sweaters encouraged, and $2 beers.",
+                "note": "$20 per player ($80 per team) · tee times 4–7pm · Pickens Golf Club, 1018 Country Club Rd., Pickens",
+                "url": "https://cityofpickens.com/event/christmas-par-3-scramble/",
                 "source": "City of Pickens"
             },
             {
                 "day": "Friday & Saturday",
-                "date_display": "December 11 & 12",
-                "date": "2026-12-11",
-                "tag": "Pendleton",
-                "title": "Christkindlmarkt in Pendleton",
-                "body": "This is the last weekend of Pendleton's Christkindlmarkt. The town's events list also shows Santa photos at the Guardhouse during market hours.",
-                "note": "Free · 4–8pm Fri & Sat · Santa photos 4:30–7:30pm · market location not stated on the town page",
-                "url": "https://www.townofpendleton.org/Events-directory/Christkindlmarkt-2026",
-                "source": "Town of Pendleton"
-            },
-            {
-                "day": "Friday & Saturday",
-                "date_display": "December 11 & 12",
-                "date": "2026-12-11",
+                "date_display": "December 18 & 19",
+                "date": "2026-12-18",
                 "tag": "Seneca",
-                "title": "Live music at Keowee Brewing: Andrew Crocker, then Clay Johnson",
-                "body": "The brewery's own calendar names both acts this week: Andrew Crocker on Friday and Clay Johnson on Saturday, on the usual early-evening slot.",
+                "title": "Live music at Keowee Brewing: \"Cousin\" Matt Lund, then David Locke",
+                "body": "The brewery's own calendar names both acts this week: \"Cousin\" Matt Lund on Friday and David Locke on Saturday, on the usual early-evening slot.",
                 "note": "6:30–8:30pm Fri & Sat · cover not listed on the calendar · Keowee Brewing, 401 E. Main St., Seneca",
                 "url": "https://keoweebrewing.com/events-calendar",
                 "source": "Keowee Brewing"
             },
             {
                 "day": "Saturday",
-                "date_display": "December 12",
-                "date": "2026-12-12",
+                "date_display": "December 19",
+                "date": "2026-12-19",
                 "tag": "Pickens",
-                "title": "Woodland Foraging Walk at Hagood Mill",
-                "body": "A guided morning foraging walk at Hagood Mill, if you'd rather spend a winter Saturday outside.",
-                "note": "$50 · 10am–12:30pm · Hagood Mill, 138 Hagood Mill Rd., Pickens",
-                "url": "https://cityofpickens.com/event/woodland-foraging-walk-december-12-2026/",
+                "title": "Wreaths Across America at Sunrise Cemetery",
+                "body": "Pickens invites the community to lay a wreath on each veteran's grave at Sunrise Cemetery. It's a short, quiet way to start the morning.",
+                "note": "9–10am · Sunrise Cemetery, 603 E. Cedar Rock St., Pickens · price not stated (community invited)",
+                "url": "https://cityofpickens.com/event/wreaths-across-america/",
                 "source": "City of Pickens"
             },
             {
                 "day": "Saturday",
-                "date_display": "December 12",
-                "date": "2026-12-12",
-                "tag": "Long Creek",
-                "title": "Christmas on the Farm at Chattooga Belle Farm",
-                "body": "Chattooga Belle's annual holiday market brings local vendors, the Belly Busters food wagon, live music, lunch specials from Belle's Bistro, a hot cocoa bar and warm apple cider.",
-                "note": "11am–3pm · 454 Damascus Church Rd., Long Creek · admission price not posted (farm: 864-647-9768)",
-                "url": "https://www.chattoogabellefarm.com/event-details/christmas-on-the-farm-2026",
-                "source": "Chattooga Belle Farm"
+                "date_display": "December 19",
+                "date": "2026-12-19",
+                "tag": "Pickens",
+                "title": "Ed Harrison Memorial Celtic Christmas at Hagood Mill",
+                "body": "A full day of Celtic and Appalachian music at the Heritage Pavilion: Drop O' The Pure and Skeeziks headline, with Carolina Roots, the City of Greenville Pipes and Drums, and Lucy Allen and Marshall Goers. The mill will be running, with artisans and the holiday grits.",
+                "note": "$8 advance · $10 day-of · kids 9 & under free · 10am–4pm · Hagood Mill, 138 Hagood Mill Rd., Pickens",
+                "url": "https://cityofpickens.com/event/ed-harrison-memorial-celtic-christmas-2/",
+                "source": "City of Pickens"
             },
             {
                 "day": "Saturday",
-                "date_display": "December 12",
-                "date": "2026-12-12",
+                "date_display": "December 19",
+                "date": "2026-12-19",
                 "tag": "Seneca",
-                "title": "Christmas at the Cove + lighted boat parade",
-                "body": "Santa is in the South Cove park store from 5pm. At 6pm Captain Charles leads the Christmas boat parade on Lake Keowee. You can watch from shore or bring your own boat, no sign-up needed, with lineup at 5:30 at the South Cove ramp. Jacob Holcombe and Hannah Macijewski play in the Recreation building, with hot chocolate while it lasts.",
-                "note": "Free · 5–6:30pm · Santa 5pm, boat lineup 5:30pm, parade 6pm · launching? arrive before 5:30 · South Cove County Park, 1099 South Cove Rd., Seneca",
-                "url": "https://www.eventbrite.com/e/christmas-at-the-cove-tickets-2004665380116",
-                "source": "South Cove County Park (Eventbrite)"
+                "title": "A Night of Wonder: The Nutcracker opens the Seneca Center for the Arts",
+                "body": "The new Seneca Center for the Arts opens with The Nutcracker Ballet and an inaugural gala afterward. Holiday attire.",
+                "note": "Doors 4pm · ballet 5pm · gala 7pm · $50 ballet seat (gala not included) · $150 gala seating + gala party · 221 Main St., Seneca · tickets via senecacenterforthearts.com",
+                "url": "https://senecascevents.com/upcoming-events/a-night-of-wonder-the-inaugural-gala-featuring-the-nutcracker-ballet-december-19-2026",
+                "source": "City of Seneca"
             },
             {
                 "day": "Sunday",
-                "date_display": "December 13",
-                "date": "2026-12-13",
-                "tag": "Seneca",
-                "title": "Pet pictures with Santa for the Oconee Humane Society",
-                "body": "Bring your dog to Keowee Brewing for a photo with Santa. Photos are donation-based, and adoptable dogs will be on hand looking for a home for the holidays.",
-                "note": "Donation-based · 2–4pm · Keowee Brewing, 401 E. Main St., Seneca",
-                "url": "https://keoweebrewing.com/events-calendar/pictures-with-santa-oconee-humane-society-fundraiser",
-                "source": "Keowee Brewing"
+                "date_display": "December 20",
+                "date": "2026-12-20",
+                "tag": "Pickens",
+                "title": "Winter foraging walk, then Mushrooms 101, at Hagood Mill",
+                "body": "Herbalist Donna Putney leads a morning foraging walk through the winter woods. In the afternoon there's a hands-on mushroom ID and log-cultivation class. Both are capped at 10 students, so book ahead.",
+                "note": "$50 each · walk 10am–12:30pm · Mushrooms 101 1–4pm · Hagood Mill, 138 Hagood Mill Rd., Pickens",
+                "url": "https://cityofpickens.com/event/woodland-foraging-walk-december-20-2026/",
+                "source": "City of Pickens"
             },
             {
-                "day": "Friday & Saturday",
-                "date_display": "December 11 & 12",
-                "date": "2026-12-11",
+                "day": "Friday–Sunday",
+                "date_display": "December 18–20",
+                "date": "2026-12-18",
                 "tag": "Salem",
                 "title": "Weekend at Jocassee Valley Brewing",
-                "body": "Jocassee Valley Brewing usually lines up music and food trucks on weekends, but its schedule only ran through December 6 as of publish. This weekend's bands and trucks weren't posted, so check their page or call before you drive up.",
-                "note": "Lineup not posted as of publish · open Wed–Sat 9am–9pm, Sun 12–7pm per their site · 13412 N. Hwy 11, Salem · 864-873-0048",
+                "body": "Jocassee Valley Brewing's weekly calendar is posted. Friday has Caleb Rollins with One Armed Smoker on food. Saturday is Brown Mountain Lightning Bugs, with Buns & Bones. Sunday has an old-time jam at 1, Goers & Allen at 4, and Farm to Fire Fermentery pizza.",
+                "note": "Music 6:30pm Fri & Sat · Sun jam 1pm, Goers & Allen 4pm · cover not listed · 13412 N. Hwy 11, Salem · 864-873-0048",
                 "url": "https://jocasseevalleybrewing.com",
                 "source": "Jocassee Valley Brewing"
             }
@@ -111,74 +100,66 @@
         "plan": [
             {
                 "day": "Friday",
-                "title": "Eat downtown before the Walhalla PAC show",
-                "body": "The KISS tribute starts at 7:30, so get to Main Street early and have dinner within walking distance of the theater.",
+                "title": "Brewery night, either end of the lake",
+                "body": "Keowee Brewing in Seneca and Jocassee Valley Brewing up in Salem both have music at 6:30. Pick the end of the lake you're on.",
                 "url": "/eat-and-drink/",
                 "label": "Find a spot to eat & drink →"
             },
             {
                 "day": "Saturday",
-                "title": "Join the boat parade from South Cove",
-                "body": "Anyone can join the Christmas boat parade without signing up. Lineup is 5:30pm at the South Cove ramp, so arrive before then if you're launching. The NWS forecast (issued Dec 8) calls for a sunny Saturday near 55 and a low around 32 that night, so bring nav lights and real layers.",
-                "url": "/boat-ramps/",
-                "label": "See the boat ramps →"
+                "title": "Celtic Christmas by day, Nutcracker by evening",
+                "body": "Hagood Mill runs until 4, and doors in Seneca open at 4 for the 5pm ballet. If you're doing both, leave Pickens by mid-afternoon.",
+                "url": "/map/",
+                "label": "Open the map →"
             },
             {
                 "day": "Sunday",
-                "title": "Check the water before a winter lake day",
-                "body": "NWS gives Sunday a 40% chance of rain with a high near 57, then rain Sunday night (90%). If you're headed to Devils Fork, the Oconee Bell Trail is closed for maintenance until December 26. Check the lake level before you launch.",
+                "title": "A quiet winter lake morning",
+                "body": "Devils Fork's Oconee Bell Trail is closed for maintenance until December 26, so check the water instead. Look up the lake level before you launch.",
                 "url": "/lake-level/",
                 "label": "Check the lake level →"
             }
         ],
         "sources": [
             {
-                "label": "Walhalla Performing Arts Center — Events calendar (Fri Dec 11, 7:30pm show confirmed. The venue page shows no title or ticket price for that date. The KISS \"Destroyer\" billing comes from Visit Oconee)",
-                "url": "https://walhallapac.com/events/"
-            },
-            {
-                "label": "City of Pickens — Events (Christmas Parade Dec 11 7–8pm. Woodland Foraging Walk Dec 12, $50. No route or rain date posted for the parade)",
-                "url": "https://cityofpickens.com/event/pickens-christmas-parade/"
-            },
-            {
-                "label": "Town of Pendleton — Christkindlmarkt 2026 (free, 4–8pm Fri & Sat. No market venue stated)",
-                "url": "https://www.townofpendleton.org/Events-directory/Christkindlmarkt-2026"
-            },
-            {
-                "label": "South Cove County Park — Christmas at the Cove on Eventbrite (free. Santa 5pm, boat parade 6pm, lineup 5:30pm)",
-                "url": "https://www.eventbrite.com/e/christmas-at-the-cove-tickets-2004665380116"
-            },
-            {
-                "label": "Chattooga Belle Farm — Christmas on the Farm 2026 (11am–3pm. No price posted)",
-                "url": "https://www.chattoogabellefarm.com/event-details/christmas-on-the-farm-2026"
-            },
-            {
-                "label": "Keowee Brewing — Events calendar (Andrew Crocker Fri, Clay Johnson Sat, both 6:30–8:30pm. Pet pictures with Santa Sun 2–4pm, donation-based. The calendar doesn't state a cover charge)",
+                "label": "Keowee Brewing — Events calendar (\"Cousin\" Matt Lund Fri, David Locke Sat, both 6:30–8:30pm. No cover charge stated)",
                 "url": "https://keoweebrewing.com/events-calendar"
             },
             {
-                "label": "Jocassee Valley Brewing — weekly lineup (posted only through Dec 6 as of publish, and the site returned errors when rechecked, so no bands or trucks are named)",
+                "label": "Jocassee Valley Brewing — weekly calendar (Caleb Rollins Fri, Brown Mountain Lightning Bugs Sat, both 6:30pm. Sunday old-time jam 1pm and Goers & Allen 4pm. Friday's posted hours read \"9PM-9PM\", likely a typo, so no Friday opening time is given)",
                 "url": "https://jocasseevalleybrewing.com/"
+            },
+            {
+                "label": "City of Pickens — Events (Par 3 Scramble, Wreaths Across America, Celtic Christmas, Foraging Walk, Mushrooms 101)",
+                "url": "https://cityofpickens.com/events/"
+            },
+            {
+                "label": "City of Seneca — A Night of Wonder flyer (Dec 19, doors 4pm, ballet 5pm, gala 7pm, $50 / $150)",
+                "url": "https://senecascevents.com/upcoming-events/a-night-of-wonder-the-inaugural-gala-featuring-the-nutcracker-ballet-december-19-2026"
+            },
+            {
+                "label": "SC Botanical Garden — Friday Garden Forays on Eventbrite (Dec 18, 10–11:30am, $10, registration required)",
+                "url": "https://www.eventbrite.com/e/friday-garden-forays-fall-2026-tickets-1993850543649"
+            },
+            {
+                "label": "Walhalla Performing Arts Center — Events (no shows Dec 18–20. Next listed show is Jan 16)",
+                "url": "https://walhallapac.com/events/"
             },
             {
                 "label": "SC State Parks — Devils Fork (Oconee Bell Trail closed for maintenance, reopening Dec 26)",
                 "url": "https://southcarolinaparks.com/devils-fork"
             },
             {
-                "label": "Jocassee Lake Tours — Cool Season hours (Oct 1–Apr 30), Tue–Sat 10am–4pm, closed Sun & Mon. No special tours listed for this weekend",
+                "label": "Jocassee Lake Tours — Cool Season hours (Oct 1–Apr 30), Tue–Sat 10am–4pm, closed Sun & Mon. No special tours listed",
                 "url": "https://jocasseelaketours.com"
             },
             {
-                "label": "Left out because no primary page confirmed them: Santa at the Alexander Amphitheater (on Visit Oconee only, not on Seneca's city pages), It's Snowing at the Mercantile (on Visit Oconee only; the shop's site doesn't mention it and its Facebook can't be read), Cookies with Santa (Walhalla's own page shows the 2025 Depot date; the 2026 listing moves it to the Community Center with no readable date), and the Veterans Christmas Drop-In (only a 2025 listing exists). Walhalla's Frosty's Night Ride at Stumphouse is canceled this year.",
+                "label": "Left out because no primary page confirmed them: Santa at the Alexander Amphitheater, Dec 18–20 (on Visit Oconee only, not on Seneca's city pages), and It's Snowing at the Mercantile, Dec 19 (on Visit Oconee only; the shop's site doesn't mention it). Walhalla's Tree Lighting and Cookies with Santa pages show no readable date. Pendleton's events directory lists nothing this weekend.",
                 "url": "https://visitoconeesc.com/events/"
             },
             {
-                "label": "Not checked this week: Seneca Treehouse Project (site unreachable from our network), Duke Energy World of Energy (page blocked our request), City of Clemson calendar (server error). Jazz on the Alley is out of season.",
+                "label": "Not checked this week: Seneca Treehouse Project, Blue Ridge Arts Center and the City of Clemson calendar (unreachable from our network), and Duke Energy World of Energy (returned an empty page). Jazz on the Alley is out of season.",
                 "url": "https://seneca.sc.us/government/departments/events-and-happenings/jazz-on-the-alley"
-            },
-            {
-                "label": "National Weather Service — Lake Keowee point forecast, issued 1:23pm Dec 8 (Fri night low ~27, Sat night ~32, rain Sun night 90%)",
-                "url": "https://forecast.weather.gov/MapClick.php?lat=34.85&lon=-82.93"
             }
         ]
     }
