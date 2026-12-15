@@ -31,6 +31,17 @@
                 "source": "City of Pickens"
             },
             {
+                "day": "Friday",
+                "date_display": "December 18",
+                "date": "2026-12-18",
+                "tag": "Seneca",
+                "title": "Santa Pub Crawl with Women on Lake Keowee",
+                "body": "Women on Lake Keowee is running a Santa Pub Crawl through downtown Seneca on Friday night. The Facebook event confirms the date, but we couldn't read the rest of it. Open the event for the start time, the meeting spot and the stops.",
+                "note": "Time, meeting spot, stops and any donation ask not readable as of publish · downtown Seneca · see the Facebook event",
+                "url": "https://www.facebook.com/events/1158642806668862/",
+                "source": "Women on Lake Keowee (Facebook)"
+            },
+            {
                 "day": "Friday & Saturday",
                 "date_display": "December 18 & 19",
                 "date": "2026-12-18",
@@ -153,6 +164,10 @@
                 "url": "https://www.eventbrite.com/e/friday-garden-forays-fall-2026-tickets-1993850543649"
             },
             {
+                "label": "Women on Lake Keowee — Santa Pub Crawl on Facebook (only the date, Fri Dec 18, and downtown Seneca were readable. No time, meeting spot or stops)",
+                "url": "https://www.facebook.com/events/1158642806668862/"
+            },
+            {
                 "label": "Walhalla Performing Arts Center — Events (no shows Dec 18–20. Next listed show is Jan 16)",
                 "url": "https://walhallapac.com/events/"
             },
@@ -169,7 +184,7 @@
                 "url": "https://jocasseelaketours.com"
             },
             {
-                "label": "Left out because no primary page confirmed them: Santa and holiday nights at the Alexander Amphitheater, Dec 18–20 (on Visit Oconee and Lake Hartwell Country only, not on Seneca's city pages), Seneca's Magical Musical Holiday Light Show (no 2026 listing on the city's event pages), the Festival of Trees and Ornaments & Holiday Fun at the World of Energy (Duke's page blocked our request), the Santa Pub Crawl (Women on Lake Keowee's site unreachable), Jocassee Band at The Spot on the Alley (venue site needs JavaScript), and It's Snowing at the Mercantile, Dec 19 (on Visit Oconee only). Walhalla's Tree Lighting and Cookies with Santa pages show no readable date. Pendleton's events directory lists nothing this weekend.",
+                "label": "Left out because no primary page confirmed them: Santa and holiday nights at the Alexander Amphitheater, Dec 18–20, and Seneca's Magical Musical Holiday Light Show (senecascevents.com shows only 2024 light-show footage and no 2026 dates for either), the Festival of Trees and Ornaments & Holiday Fun at the World of Energy (Duke's events page blocked our request), Jocassee Band at The Spot on the Alley (the venue's site serves a JavaScript check we can't pass), and It's Snowing at the Mercantile, Dec 19 (on Visit Oconee only). Walhalla's Tree Lighting and Cookies with Santa pages show no readable date. Pendleton's events directory lists nothing this weekend.",
                 "url": "https://visitoconeesc.com/events/"
             },
             {
