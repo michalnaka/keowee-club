@@ -89,6 +89,17 @@
                 "day": "Friday–Sunday",
                 "date_display": "December 18–20",
                 "date": "2026-12-18",
+                "tag": "Mountain Rest",
+                "title": "Holiday Light Show at Oconee State Park",
+                "body": "A drive-through light show around the Lake Loop of the campground. It runs every night through January 10, so you can go any evening this weekend. Bring cocoa for the car.",
+                "note": "Nightly 6–10pm through Jan 10 · free with park admission ($5 adult, $3.25 SC seniors, $3 ages 6–15, 5 & under free) · Oconee State Park, Lake Loop campground",
+                "url": "https://southcarolinaparks.com/products/10004975",
+                "source": "SC State Parks"
+            },
+            {
+                "day": "Friday–Sunday",
+                "date_display": "December 18–20",
+                "date": "2026-12-18",
                 "tag": "Salem",
                 "title": "Weekend at Jocassee Valley Brewing",
                 "body": "Jocassee Valley Brewing's weekly calendar is posted. Friday has Caleb Rollins with One Armed Smoker on food. Saturday is Brown Mountain Lightning Bugs, with Buns & Bones. Sunday has an old-time jam at 1, Goers & Allen at 4, and Farm to Fire Fermentery pizza.",
@@ -150,11 +161,15 @@
                 "url": "https://southcarolinaparks.com/devils-fork"
             },
             {
+                "label": "SC State Parks — Oconee State Park Holiday Light Show (drive-through, nightly 6–10pm, Dec 1–Jan 10, free with park admission)",
+                "url": "https://southcarolinaparks.com/products/10004975"
+            },
+            {
                 "label": "Jocassee Lake Tours — Cool Season hours (Oct 1–Apr 30), Tue–Sat 10am–4pm, closed Sun & Mon. No special tours listed",
                 "url": "https://jocasseelaketours.com"
             },
             {
-                "label": "Left out because no primary page confirmed them: Santa at the Alexander Amphitheater, Dec 18–20 (on Visit Oconee only, not on Seneca's city pages), and It's Snowing at the Mercantile, Dec 19 (on Visit Oconee only; the shop's site doesn't mention it). Walhalla's Tree Lighting and Cookies with Santa pages show no readable date. Pendleton's events directory lists nothing this weekend.",
+                "label": "Left out because no primary page confirmed them: Santa and holiday nights at the Alexander Amphitheater, Dec 18–20 (on Visit Oconee and Lake Hartwell Country only, not on Seneca's city pages), Seneca's Magical Musical Holiday Light Show (no 2026 listing on the city's event pages), the Festival of Trees and Ornaments & Holiday Fun at the World of Energy (Duke's page blocked our request), the Santa Pub Crawl (Women on Lake Keowee's site unreachable), Jocassee Band at The Spot on the Alley (venue site needs JavaScript), and It's Snowing at the Mercantile, Dec 19 (on Visit Oconee only). Walhalla's Tree Lighting and Cookies with Santa pages show no readable date. Pendleton's events directory lists nothing this weekend.",
                 "url": "https://visitoconeesc.com/events/"
             },
             {
