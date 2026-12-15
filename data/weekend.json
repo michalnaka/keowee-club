@@ -81,7 +81,7 @@
                 "tag": "Seneca",
                 "title": "A Night of Wonder: The Nutcracker opens the Seneca Center for the Arts",
                 "body": "The new Seneca Center for the Arts opens with The Nutcracker Ballet and an inaugural gala afterward. Holiday attire.",
-                "note": "Doors 4pm · ballet 5pm · gala 7pm · $50 ballet seat (gala not included) · $150 gala seating + gala party · 221 Main St., Seneca · tickets via senecacenterforthearts.com",
+                "note": "Doors 4pm · ballet 5pm · gala 7pm · $50 ballet seat (gala not included) · $150 gala seating + gala party · 221 Main St., Seneca · tickets via senecacenterforthearts.com · details: 864-888-0880 (per the city newsletter)",
                 "url": "https://senecascevents.com/upcoming-events/a-night-of-wonder-the-inaugural-gala-featuring-the-nutcracker-ballet-december-19-2026",
                 "source": "City of Seneca"
             },
@@ -95,6 +95,28 @@
                 "note": "$50 each · walk 10am–12:30pm · Mushrooms 101 1–4pm · Hagood Mill, 138 Hagood Mill Rd., Pickens",
                 "url": "https://cityofpickens.com/event/woodland-foraging-walk-december-20-2026/",
                 "source": "City of Pickens"
+            },
+            {
+                "day": "Friday–Sunday",
+                "date_display": "December 18–20",
+                "date": "2026-12-18",
+                "tag": "Seneca",
+                "title": "Santa at the Alexander Amphitheater + rides on the Spirit and Pride of Seneca",
+                "body": "Santa spends his last December weekend at the Alexander Amphitheater, all three nights. On the same nights the Spirit of Seneca and the Pride of Seneca give free rides around downtown. There's free hot chocolate, and s'mores are for sale.",
+                "note": "Free · 6–8:30pm Fri, Sat & Sun · s'mores $5 for a box of 2 · Alexander Amphitheater, 300 Main St., Seneca",
+                "url": "https://seneca.sc.us/documents/newsletter/2026/seneca-spotlight-newsletter-2026-november.pdf",
+                "source": "City of Seneca (Seneca Spotlight, Nov. 2026)"
+            },
+            {
+                "day": "Friday–Sunday",
+                "date_display": "December 18–20",
+                "date": "2026-12-18",
+                "tag": "Seneca",
+                "title": "Magical Musical Holiday Light Show in downtown Seneca",
+                "body": "Seneca's light show runs every night through New Year's Eve, with more lights and new photo spots this year. Pair it with Santa at the amphitheater.",
+                "note": "Nightly 5:30–10pm through Dec 31 · price not stated in the city's newsletter · park not named in the newsletter (the city's events site shows past shows in Norton-Thompson Park)",
+                "url": "https://seneca.sc.us/documents/newsletter/2026/seneca-spotlight-newsletter-2026-november.pdf",
+                "source": "City of Seneca (Seneca Spotlight, Nov. 2026)"
             },
             {
                 "day": "Friday–Sunday",
@@ -160,6 +182,10 @@
                 "url": "https://senecascevents.com/upcoming-events/a-night-of-wonder-the-inaugural-gala-featuring-the-nutcracker-ballet-december-19-2026"
             },
             {
+                "label": "City of Seneca — Seneca Spotlight newsletter, November 2026 (Santa at the Alexander Amphitheater and free rides on the Spirit and Pride of Seneca Dec 18–20, 6–8:30pm; light show nightly 5:30–10pm through Dec 31, price and park not stated; Nutcracker Gala details line 864-888-0880)",
+                "url": "https://seneca.sc.us/documents/newsletter/2026/seneca-spotlight-newsletter-2026-november.pdf"
+            },
+            {
                 "label": "SC Botanical Garden — Friday Garden Forays on Eventbrite (Dec 18, 10–11:30am, $10, registration required)",
                 "url": "https://www.eventbrite.com/e/friday-garden-forays-fall-2026-tickets-1993850543649"
             },
@@ -184,7 +210,7 @@
                 "url": "https://jocasseelaketours.com"
             },
             {
-                "label": "Left out because no primary page confirmed them: Santa and holiday nights at the Alexander Amphitheater, Dec 18–20, and Seneca's Magical Musical Holiday Light Show (senecascevents.com shows only 2024 light-show footage and no 2026 dates for either), the Festival of Trees and Ornaments & Holiday Fun at the World of Energy (Duke's events page blocked our request), Jocassee Band at The Spot on the Alley (the venue's site serves a JavaScript check we can't pass), and It's Snowing at the Mercantile, Dec 19 (on Visit Oconee only). Walhalla's Tree Lighting and Cookies with Santa pages show no readable date. Pendleton's events directory lists nothing this weekend.",
+                "label": "Left out because no primary page confirmed them: the Festival of Trees and Ornaments & Holiday Fun at the World of Energy (Duke's events page blocked our request), Jocassee Band at The Spot on the Alley (the venue's site serves a JavaScript check we can't pass), and It's Snowing at the Mercantile, Dec 19 (on Visit Oconee only). Walhalla's Tree Lighting and Cookies with Santa pages show no readable date. Pendleton's events directory lists nothing this weekend.",
                 "url": "https://visitoconeesc.com/events/"
             },
             {
