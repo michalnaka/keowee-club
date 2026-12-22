@@ -1,220 +1,151 @@
 {
     "edition": {
-        "start": "2026-12-18",
-        "end": "2026-12-20",
-        "date_display": "December 18–20",
-        "updated": "2026-12-15",
-        "updated_display": "December 15, 2026",
+        "start": "2026-12-25",
+        "end": "2026-12-27",
+        "date_display": "December 25–27",
+        "updated": "2026-12-22",
+        "updated_display": "December 22, 2026",
         "title": "This weekend on Keowee + Jocassee",
-        "dek": "The Seneca Center for the Arts opens Saturday with The Nutcracker and a gala. Up the road, Hagood Mill fills Saturday with its Celtic Christmas and offers winter foraging and mushroom classes on Sunday. Both breweries have named acts all weekend.",
+        "dek": "Christmas falls on Friday, so this is a short list. Two holiday light shows run nightly, Halem Albright plays Keowee Brewing on Saturday, and Jocassee Lake Tours is taking bookings for Saturday and Sunday. Oconee Station opens its 1792 blockhouse for a ranger tour on Sunday.",
         "events": [
             {
-                "day": "Friday",
-                "date_display": "December 18",
-                "date": "2026-12-18",
-                "tag": "Clemson",
-                "title": "Friday Garden Foray at the SC Botanical Garden",
-                "body": "Naturalist James Wilkins leads a roughly 90-minute winter walk through a different corner of the garden, looking at native plants and what they're doing this time of year. Binoculars welcome; registration is required.",
-                "note": "$10 per person · 10–11:30am · South Carolina Botanical Garden, Clemson · register through Eventbrite",
-                "url": "https://www.eventbrite.com/e/friday-garden-forays-fall-2026-tickets-1993850543649",
-                "source": "SC Botanical Garden (Eventbrite)"
-            },
-            {
-                "day": "Friday",
-                "date_display": "December 18",
-                "date": "2026-12-18",
-                "tag": "Pickens",
-                "title": "Christmas Par 3 Scramble at Pickens Golf Club",
-                "body": "A four-player scramble on the Par 3 course with a best-dressed Christmas team contest. Ugly sweaters encouraged, and $2 beers.",
-                "note": "$20 per player ($80 per team) · tee times 4–7pm · Pickens Golf Club, 1018 Country Club Rd., Pickens",
-                "url": "https://cityofpickens.com/event/christmas-par-3-scramble/",
-                "source": "City of Pickens"
-            },
-            {
-                "day": "Friday",
-                "date_display": "December 18",
-                "date": "2026-12-18",
-                "tag": "Seneca",
-                "title": "Santa Pub Crawl with Women on Lake Keowee",
-                "body": "Women on Lake Keowee is running a Santa Pub Crawl through downtown Seneca on Friday night. The Facebook event confirms the date, but we couldn't read the rest of it. Open the event for the start time, the meeting spot and the stops.",
-                "note": "Time, meeting spot, stops and any donation ask not readable as of publish · downtown Seneca · see the Facebook event",
-                "url": "https://www.facebook.com/events/1158642806668862/",
-                "source": "Women on Lake Keowee (Facebook)"
-            },
-            {
-                "day": "Friday & Saturday",
-                "date_display": "December 18 & 19",
-                "date": "2026-12-18",
-                "tag": "Seneca",
-                "title": "Live music at Keowee Brewing: \"Cousin\" Matt Lund, then David Locke",
-                "body": "The brewery's own calendar names both acts this week: \"Cousin\" Matt Lund on Friday and David Locke on Saturday, on the usual early-evening slot.",
-                "note": "6:30–8:30pm Fri & Sat · cover not listed on the calendar · Keowee Brewing, 401 E. Main St., Seneca",
-                "url": "https://keoweebrewing.com/events-calendar",
-                "source": "Keowee Brewing"
-            },
-            {
-                "day": "Saturday",
-                "date_display": "December 19",
-                "date": "2026-12-19",
-                "tag": "Pickens",
-                "title": "Wreaths Across America at Sunrise Cemetery",
-                "body": "Pickens invites the community to lay a wreath on each veteran's grave at Sunrise Cemetery. It's a short, quiet way to start the morning.",
-                "note": "9–10am · Sunrise Cemetery, 603 E. Cedar Rock St., Pickens · price not stated (community invited)",
-                "url": "https://cityofpickens.com/event/wreaths-across-america/",
-                "source": "City of Pickens"
-            },
-            {
-                "day": "Saturday",
-                "date_display": "December 19",
-                "date": "2026-12-19",
-                "tag": "Pickens",
-                "title": "Ed Harrison Memorial Celtic Christmas at Hagood Mill",
-                "body": "A full day of Celtic and Appalachian music at the Heritage Pavilion: Drop O' The Pure and Skeeziks headline, with Carolina Roots, the City of Greenville Pipes and Drums, and Lucy Allen and Marshall Goers. The mill will be running, with artisans and the holiday grits.",
-                "note": "$8 advance · $10 day-of · kids 9 & under free · 10am–4pm · Hagood Mill, 138 Hagood Mill Rd., Pickens",
-                "url": "https://cityofpickens.com/event/ed-harrison-memorial-celtic-christmas-2/",
-                "source": "City of Pickens"
-            },
-            {
-                "day": "Saturday",
-                "date_display": "December 19",
-                "date": "2026-12-19",
-                "tag": "Seneca",
-                "title": "A Night of Wonder: The Nutcracker opens the Seneca Center for the Arts",
-                "body": "The new Seneca Center for the Arts opens with The Nutcracker Ballet and an inaugural gala afterward. Holiday attire.",
-                "note": "Doors 4pm · ballet 5pm · gala 7pm · $50 ballet seat (gala not included) · $150 gala seating + gala party · 221 Main St., Seneca · tickets via senecacenterforthearts.com · details: 864-888-0880 (per the city newsletter)",
-                "url": "https://senecascevents.com/upcoming-events/a-night-of-wonder-the-inaugural-gala-featuring-the-nutcracker-ballet-december-19-2026",
-                "source": "City of Seneca"
-            },
-            {
-                "day": "Sunday",
-                "date_display": "December 20",
-                "date": "2026-12-20",
-                "tag": "Pickens",
-                "title": "Winter foraging walk, then Mushrooms 101, at Hagood Mill",
-                "body": "Herbalist Donna Putney leads a morning foraging walk through the winter woods. In the afternoon there's a hands-on mushroom ID and log-cultivation class. Both are capped at 10 students, so book ahead.",
-                "note": "$50 each · walk 10am–12:30pm · Mushrooms 101 1–4pm · Hagood Mill, 138 Hagood Mill Rd., Pickens",
-                "url": "https://cityofpickens.com/event/woodland-foraging-walk-december-20-2026/",
-                "source": "City of Pickens"
-            },
-            {
                 "day": "Friday–Sunday",
-                "date_display": "December 18–20",
-                "date": "2026-12-18",
-                "tag": "Seneca",
-                "title": "Santa at the Alexander Amphitheater + rides on the Spirit and Pride of Seneca",
-                "body": "Santa spends his last December weekend at the Alexander Amphitheater, all three nights. On the same nights the Spirit of Seneca and the Pride of Seneca give free rides around downtown. There's free hot chocolate, and s'mores are for sale.",
-                "note": "Free · 6–8:30pm Fri, Sat & Sun · s'mores $5 for a box of 2 · Alexander Amphitheater, 300 Main St., Seneca",
-                "url": "https://seneca.sc.us/documents/newsletter/2026/seneca-spotlight-newsletter-2026-november.pdf",
-                "source": "City of Seneca (Seneca Spotlight, Nov. 2026)"
-            },
-            {
-                "day": "Friday–Sunday",
-                "date_display": "December 18–20",
-                "date": "2026-12-18",
+                "date_display": "December 25–27",
+                "date": "2026-12-25",
                 "tag": "Seneca",
                 "title": "Magical Musical Holiday Light Show in downtown Seneca",
-                "body": "Seneca's light show runs every night through New Year's Eve, with more lights and new photo spots this year. Pair it with Santa at the amphitheater.",
-                "note": "Nightly 5:30–10pm through Dec 31 · price not stated in the city's newsletter · park not named in the newsletter (the city's events site shows past shows in Norton-Thompson Park)",
-                "url": "https://seneca.sc.us/documents/newsletter/2026/seneca-spotlight-newsletter-2026-november.pdf",
-                "source": "City of Seneca (Seneca Spotlight, Nov. 2026)"
+                "body": "The city's December newsletter has the light show running every night through New Year's Eve. This is its last weekend. The Santa nights at the amphitheater wrapped up on December 20.",
+                "note": "Nightly 5:30–10pm through Dec 31 · the listing makes no exception for Christmas night · price not stated · park not named in the newsletter (the city's events site shows past shows in Norton-Thompson Park)",
+                "url": "https://seneca.sc.us/documents/newsletter/2026/seneca-spotlight-newsletter-2026-december.pdf",
+                "source": "City of Seneca (Seneca Spotlight, Dec. 2026)"
             },
             {
                 "day": "Friday–Sunday",
-                "date_display": "December 18–20",
-                "date": "2026-12-18",
+                "date_display": "December 25–27",
+                "date": "2026-12-25",
                 "tag": "Mountain Rest",
                 "title": "Holiday Light Show at Oconee State Park",
-                "body": "A drive-through light show around the Lake Loop of the campground. It runs every night through January 10, so you can go any evening this weekend. Bring cocoa for the car.",
-                "note": "Nightly 6–10pm through Jan 10 · free with park admission ($5 adult, $3.25 SC seniors, $3 ages 6–15, 5 & under free) · Oconee State Park, Lake Loop campground",
+                "body": "A drive-through light show around the Lake Loop of the campground, listed for every night through January 10. The park suggests bringing cocoa for the car, and we agree.",
+                "note": "Nightly 6–10pm through Jan 10 · free with park admission ($5 adult, $3.25 SC seniors, $3 ages 6–15, 5 & under free) · Oconee State Park, 624 State Park Rd., Mountain Rest · 864-638-5353",
                 "url": "https://southcarolinaparks.com/products/10004975",
                 "source": "SC State Parks"
             },
             {
-                "day": "Friday–Sunday",
-                "date_display": "December 18–20",
-                "date": "2026-12-18",
+                "day": "Saturday",
+                "date_display": "December 26",
+                "date": "2026-12-26",
+                "tag": "Seneca",
+                "title": "Live music at Keowee Brewing: Halem Albright",
+                "body": "The brewery is closed on Christmas Day and back to normal hours on Saturday, with Halem Albright on the calendar for the evening. If you're in town early, Billy Bauer leads the annual holiday sing-along there on Christmas Eve, 4:30–6:30pm.",
+                "note": "6:30–8:30pm Sat · taproom 11am–9pm, kitchen until 8:30pm · cover not listed on the calendar · Keowee Brewing, 401 E. Main St., Seneca",
+                "url": "https://keoweebrewing.com/events-calendar",
+                "source": "Keowee Brewing"
+            },
+            {
+                "day": "Saturday & Sunday",
+                "date_display": "December 26 & 27",
+                "date": "2026-12-26",
                 "tag": "Salem",
-                "title": "Weekend at Jocassee Valley Brewing",
-                "body": "Jocassee Valley Brewing's weekly calendar is posted. Friday has Caleb Rollins with One Armed Smoker on food. Saturday is Brown Mountain Lightning Bugs, with Buns & Bones. Sunday has an old-time jam at 1, Goers & Allen at 4, and Farm to Fire Fermentery pizza.",
-                "note": "Music 6:30pm Fri & Sat · Sun jam 1pm, Goers & Allen 4pm · cover not listed · 13412 N. Hwy 11, Salem · 864-873-0048",
-                "url": "https://jocasseevalleybrewing.com",
-                "source": "Jocassee Valley Brewing"
+                "title": "Christmas-week boat tours on Lake Jocassee",
+                "body": "Jocassee Lake Tours is offering public and private tours on both days after Christmas. Its regular cool-season lake tour runs three hours, late morning on Saturday and afternoon on Sunday, with up to 12 people per boat. Dress in warm layers and book ahead.",
+                "note": "$65 per person for the lake tour, all ages · Sat 11am–2pm · Sun 2–5pm · book online or call 864-280-5501 (the office is listed as closed Sundays)",
+                "url": "https://jocasseelaketours.com/all-tours/lake-tours/",
+                "source": "Jocassee Lake Tours"
+            },
+            {
+                "day": "Sunday",
+                "date_display": "December 27",
+                "date": "2026-12-27",
+                "tag": "Walhalla",
+                "title": "Historic Building Tour at Oconee Station",
+                "body": "A ranger opens up the two oldest buildings on the grounds: a stone blockhouse from 1792 and the brick house a trading-post merchant lived in from 1805. Sign up on Saturday, because registration closes the evening before.",
+                "note": "$5 per person · 5 & under free · 1–2:30pm · register online by 5pm Saturday · meet at the park office, 500 Oconee Station Rd., Walhalla · 864-638-0079",
+                "url": "https://southcarolinaparks.com/products/10002684",
+                "source": "SC State Parks"
             }
         ],
         "plan": [
             {
                 "day": "Friday",
-                "title": "Brewery night, either end of the lake",
-                "body": "Keowee Brewing in Seneca and Jocassee Valley Brewing up in Salem both have music at 6:30. Pick the end of the lake you're on.",
-                "url": "/eat-and-drink/",
-                "label": "Find a spot to eat & drink →"
-            },
-            {
-                "day": "Saturday",
-                "title": "Celtic Christmas by day, Nutcracker by evening",
-                "body": "Hagood Mill runs until 4, and doors in Seneca open at 4 for the 5pm ballet. If you're doing both, leave Pickens by mid-afternoon.",
+                "title": "Christmas night, lights from the car",
+                "body": "Pick the light show closest to you: downtown Seneca from 5:30 or Oconee State Park from 6. Keowee Brewing is closed for the day, so eat first.",
                 "url": "/map/",
                 "label": "Open the map →"
             },
             {
+                "day": "Saturday",
+                "title": "Walk Jocassee, then music in Seneca",
+                "body": "Devils Fork says the Oconee Bell Trail reopens Saturday after maintenance. Walk that, then head down to Keowee Brewing for Halem Albright at 6:30.",
+                "url": "/eat-and-drink/",
+                "label": "Find a spot to eat & drink →"
+            },
+            {
                 "day": "Sunday",
-                "title": "A quiet winter lake morning",
-                "body": "Devils Fork's Oconee Bell Trail is closed for maintenance until December 26, so check the water instead. Look up the lake level before you launch.",
+                "title": "Check the water before you launch",
+                "body": "A flood watch covers the area until Thursday afternoon, with several inches of rain in the forecast. Look up the lake level first, and watch for floating debris near the ramps.",
                 "url": "/lake-level/",
                 "label": "Check the lake level →"
             }
         ],
         "sources": [
             {
-                "label": "Keowee Brewing — Events calendar (\"Cousin\" Matt Lund Fri, David Locke Sat, both 6:30–8:30pm. No cover charge stated)",
+                "label": "City of Seneca — Seneca Spotlight newsletter, December 2026 (light show nightly 5:30–10pm through Dec 31; price and park not stated. Santa nights ended Dec 20)",
+                "url": "https://seneca.sc.us/documents/newsletter/2026/seneca-spotlight-newsletter-2026-december.pdf"
+            },
+            {
+                "label": "SC State Parks — Oconee State Park Holiday Light Show (drive-through, every day 6–10pm, Dec 1–Jan 10, free with park admission)",
+                "url": "https://southcarolinaparks.com/products/10004975"
+            },
+            {
+                "label": "Keowee Brewing — Events calendar (closed Christmas Day; Halem Albright Sat 6:30–8:30pm; holiday sing-along with Billy Bauer Dec 24, 4:30–6:30pm. No cover charge stated)",
                 "url": "https://keoweebrewing.com/events-calendar"
             },
             {
-                "label": "Jocassee Valley Brewing — weekly calendar (Caleb Rollins Fri, Brown Mountain Lightning Bugs Sat, both 6:30pm. Sunday old-time jam 1pm and Goers & Allen 4pm. Friday's posted hours read \"9PM-9PM\", likely a typo, so no Friday opening time is given)",
-                "url": "https://jocasseevalleybrewing.com/"
+                "label": "Jocassee Lake Tours — Blue Wall Weekly newsletter, Dec 20 (public and private Christmas tours available Dec 24, 26 and 27)",
+                "url": "https://jocasseelaketours.com/latest-newsletter/"
             },
             {
-                "label": "City of Pickens — Events (Par 3 Scramble, Wreaths Across America, Celtic Christmas, Foraging Walk, Mushrooms 101)",
-                "url": "https://cityofpickens.com/events/"
+                "label": "Jocassee Lake Tours — Lake Tours page ($65 all ages, cool season Sat 11am–2pm and Sun 2–5pm. Office hours are listed as closed Sun & Mon)",
+                "url": "https://jocasseelaketours.com/all-tours/lake-tours/"
             },
             {
-                "label": "City of Seneca — A Night of Wonder flyer (Dec 19, doors 4pm, ballet 5pm, gala 7pm, $50 / $150)",
-                "url": "https://senecascevents.com/upcoming-events/a-night-of-wonder-the-inaugural-gala-featuring-the-nutcracker-ballet-december-19-2026"
-            },
-            {
-                "label": "City of Seneca — Seneca Spotlight newsletter, November 2026 (Santa at the Alexander Amphitheater and free rides on the Spirit and Pride of Seneca Dec 18–20, 6–8:30pm; light show nightly 5:30–10pm through Dec 31, price and park not stated; Nutcracker Gala details line 864-888-0880)",
-                "url": "https://seneca.sc.us/documents/newsletter/2026/seneca-spotlight-newsletter-2026-november.pdf"
-            },
-            {
-                "label": "SC Botanical Garden — Friday Garden Forays on Eventbrite (Dec 18, 10–11:30am, $10, registration required)",
-                "url": "https://www.eventbrite.com/e/friday-garden-forays-fall-2026-tickets-1993850543649"
-            },
-            {
-                "label": "Women on Lake Keowee — Santa Pub Crawl on Facebook (only the date, Fri Dec 18, and downtown Seneca were readable. No time, meeting spot or stops)",
-                "url": "https://www.facebook.com/events/1158642806668862/"
-            },
-            {
-                "label": "Walhalla Performing Arts Center — Events (no shows Dec 18–20. Next listed show is Jan 16)",
-                "url": "https://walhallapac.com/events/"
+                "label": "SC State Parks — Oconee Station Historic Building Tour (Dec 27, 1–2:30pm, $5, registration closes 5pm the day before)",
+                "url": "https://southcarolinaparks.com/products/10002684"
             },
             {
                 "label": "SC State Parks — Devils Fork (Oconee Bell Trail closed for maintenance, reopening Dec 26)",
                 "url": "https://southcarolinaparks.com/devils-fork"
             },
             {
-                "label": "SC State Parks — Oconee State Park Holiday Light Show (drive-through, nightly 6–10pm, Dec 1–Jan 10, free with park admission)",
-                "url": "https://southcarolinaparks.com/products/10004975"
+                "label": "National Weather Service — Greenville-Spartanburg (flood watch issued Dec 22, in effect until 1pm Dec 24)",
+                "url": "https://forecast.weather.gov/MapClick.php?lat=34.85&lon=-82.93"
             },
             {
-                "label": "Jocassee Lake Tours — Cool Season hours (Oct 1–Apr 30), Tue–Sat 10am–4pm, closed Sun & Mon. No special tours listed",
-                "url": "https://jocasseelaketours.com"
+                "label": "Walhalla Performing Arts Center — Events (no shows Dec 25–27. Next listed show is Jan 16)",
+                "url": "https://walhallapac.com/events/"
             },
             {
-                "label": "Left out because no primary page confirmed them: the Festival of Trees and Ornaments & Holiday Fun at the World of Energy (Duke's events page blocked our request), Jocassee Band at The Spot on the Alley (the venue's site serves a JavaScript check we can't pass), and It's Snowing at the Mercantile, Dec 19 (on Visit Oconee only). Walhalla's Tree Lighting and Cookies with Santa pages show no readable date. Pendleton's events directory lists nothing this weekend.",
+                "label": "City of Pickens — Events (only City Hall holiday closures this weekend)",
+                "url": "https://cityofpickens.com/events/"
+            },
+            {
+                "label": "Visit Oconee SC — Events (nothing listed for Dec 25–27)",
                 "url": "https://visitoconeesc.com/events/"
             },
             {
-                "label": "Not checked this week: Seneca Treehouse Project, Blue Ridge Arts Center and the City of Clemson calendar (unreachable from our network), and Duke Energy World of Energy (returned an empty page). Jazz on the Alley is out of season.",
+                "label": "Left out: Jocassee Valley Brewing. Its posted calendar still covers Dec 16–20, so we have no lineup or holiday hours for this weekend. Call 864-873-0048 before you go.",
+                "url": "https://jocasseevalleybrewing.com"
+            },
+            {
+                "label": "Closed or canceled: Blue Ridge Arts Center is closed for the holidays Dec 21–Jan 4",
+                "url": "https://www.blueridgeartscenter.com/"
+            },
+            {
+                "label": "Closed or canceled: Frosty's Night Ride at Stumphouse Mountain Park is canceled this year, per the City of Walhalla",
+                "url": "https://www.cityofwalhalla.com/events/frostys-night-ride-at-stumphouse-mountain-park/"
+            },
+            {
+                "label": "Not readable this week: Duke Energy World of Energy and the City of Clemson (both blocked our request), Seneca Treehouse Project (site unreachable), and Two Horse Distillery (only its age check loaded). Jazz on the Alley is out of season.",
                 "url": "https://seneca.sc.us/government/departments/events-and-happenings/jazz-on-the-alley"
             }
         ]
