@@ -1,28 +1,50 @@
 {
     "edition": {
-        "start": "2026-12-25",
+        "start": "2026-12-24",
         "end": "2026-12-27",
-        "date_display": "December 25–27",
+        "date_display": "December 24–27",
         "updated": "2026-12-22",
         "updated_display": "December 22, 2026",
         "title": "This weekend on Keowee + Jocassee",
-        "dek": "Christmas falls on Friday, so this is a short list. Two holiday light shows run nightly, Halem Albright plays Keowee Brewing on Saturday, and Jocassee Lake Tours is taking bookings for Saturday and Sunday. Oconee Station opens its 1792 blockhouse for a ranger tour on Sunday.",
+        "dek": "Christmas Eve starts with a boat tour on Jocassee and ends with a holiday sing-along at Keowee Brewing. Two light shows run nightly, Halem Albright plays the brewery on Saturday, and Oconee Station opens its 1792 blockhouse for a ranger tour on Sunday.",
         "events": [
             {
-                "day": "Friday–Sunday",
-                "date_display": "December 25–27",
-                "date": "2026-12-25",
+                "day": "Thursday",
+                "date_display": "December 24",
+                "date": "2026-12-24",
+                "tag": "Seneca",
+                "title": "Annual Holiday Sing Along with Billy Bauer at Keowee Brewing",
+                "body": "Billy Bauer leads the brewery's annual Christmas Eve sing-along, timed early enough to get home for the rest of the evening. The Thursday burger and beer (or slushie) special is on too.",
+                "note": "4:30–6:30pm Thu · taproom 11am–7pm, kitchen until 6:30pm · cover not listed on the calendar · Keowee Brewing, 401 E. Main St., Seneca",
+                "url": "https://keoweebrewing.com/events-calendar",
+                "source": "Keowee Brewing"
+            },
+            {
+                "day": "Thursday, Saturday & Sunday",
+                "date_display": "December 24, 26 & 27",
+                "date": "2026-12-24",
+                "tag": "Salem",
+                "title": "Christmas-week boat tours on Lake Jocassee",
+                "body": "Jocassee Lake Tours has a Christmas Eve tour on the books, plus public and private tours on both days after Christmas. The regular cool-season lake tour runs three hours, with up to 12 people per boat. A flood watch runs until 1pm Thursday, so call to confirm the Christmas Eve trip. Dress in warm layers.",
+                "note": "$65 per person for the lake tour, all ages · Thu & Sat 11am–2pm · Sun 2–5pm · book online or call 864-280-5501 (the office is listed as closed Sundays)",
+                "url": "https://jocasseelaketours.com/all-tours/lake-tours/",
+                "source": "Jocassee Lake Tours"
+            },
+            {
+                "day": "Thursday–Sunday",
+                "date_display": "December 24–27",
+                "date": "2026-12-24",
                 "tag": "Seneca",
                 "title": "Magical Musical Holiday Light Show in downtown Seneca",
                 "body": "The city's December newsletter has the light show running every night through New Year's Eve. This is its last weekend. The Santa nights at the amphitheater wrapped up on December 20.",
-                "note": "Nightly 5:30–10pm through Dec 31 · the listing makes no exception for Christmas night · price not stated · park not named in the newsletter (the city's events site shows past shows in Norton-Thompson Park)",
+                "note": "Nightly 5:30–10pm through Dec 31 · the listing makes no exception for Christmas Eve or Christmas night · price not stated · park not named in the newsletter (the city's events site shows past shows in Norton-Thompson Park)",
                 "url": "https://seneca.sc.us/documents/newsletter/2026/seneca-spotlight-newsletter-2026-december.pdf",
                 "source": "City of Seneca (Seneca Spotlight, Dec. 2026)"
             },
             {
-                "day": "Friday–Sunday",
-                "date_display": "December 25–27",
-                "date": "2026-12-25",
+                "day": "Thursday–Sunday",
+                "date_display": "December 24–27",
+                "date": "2026-12-24",
                 "tag": "Mountain Rest",
                 "title": "Holiday Light Show at Oconee State Park",
                 "body": "A drive-through light show around the Lake Loop of the campground, listed for every night through January 10. The park suggests bringing cocoa for the car, and we agree.",
@@ -36,21 +58,10 @@
                 "date": "2026-12-26",
                 "tag": "Seneca",
                 "title": "Live music at Keowee Brewing: Halem Albright",
-                "body": "The brewery is closed on Christmas Day and back to normal hours on Saturday, with Halem Albright on the calendar for the evening. If you're in town early, Billy Bauer leads the annual holiday sing-along there on Christmas Eve, 4:30–6:30pm.",
+                "body": "The brewery is closed on Christmas Day and back to normal hours on Saturday, with Halem Albright on the calendar for the evening.",
                 "note": "6:30–8:30pm Sat · taproom 11am–9pm, kitchen until 8:30pm · cover not listed on the calendar · Keowee Brewing, 401 E. Main St., Seneca",
                 "url": "https://keoweebrewing.com/events-calendar",
                 "source": "Keowee Brewing"
-            },
-            {
-                "day": "Saturday & Sunday",
-                "date_display": "December 26 & 27",
-                "date": "2026-12-26",
-                "tag": "Salem",
-                "title": "Christmas-week boat tours on Lake Jocassee",
-                "body": "Jocassee Lake Tours is offering public and private tours on both days after Christmas. Its regular cool-season lake tour runs three hours, late morning on Saturday and afternoon on Sunday, with up to 12 people per boat. Dress in warm layers and book ahead.",
-                "note": "$65 per person for the lake tour, all ages · Sat 11am–2pm · Sun 2–5pm · book online or call 864-280-5501 (the office is listed as closed Sundays)",
-                "url": "https://jocasseelaketours.com/all-tours/lake-tours/",
-                "source": "Jocassee Lake Tours"
             },
             {
                 "day": "Sunday",
@@ -66,9 +77,9 @@
         ],
         "plan": [
             {
-                "day": "Friday",
-                "title": "Christmas night, lights from the car",
-                "body": "Pick the light show closest to you: downtown Seneca from 5:30 or Oconee State Park from 6. Keowee Brewing is closed for the day, so eat first.",
+                "day": "Thursday",
+                "title": "Sing first, then see the lights",
+                "body": "The sing-along at Keowee Brewing wraps at 6:30, and Seneca's light show is on until 10. On Christmas night the brewery is closed, but both light shows are still listed.",
                 "url": "/map/",
                 "label": "Open the map →"
             },
@@ -105,7 +116,7 @@
                 "url": "https://jocasseelaketours.com/latest-newsletter/"
             },
             {
-                "label": "Jocassee Lake Tours — Lake Tours page ($65 all ages, cool season Sat 11am–2pm and Sun 2–5pm. Office hours are listed as closed Sun & Mon)",
+                "label": "Jocassee Lake Tours — Lake Tours page ($65 all ages, cool season Tue, Thu & Sat 11am–2pm and Sun 2–5pm. Office hours are listed as closed Sun & Mon)",
                 "url": "https://jocasseelaketours.com/all-tours/lake-tours/"
             },
             {
@@ -121,15 +132,15 @@
                 "url": "https://forecast.weather.gov/MapClick.php?lat=34.85&lon=-82.93"
             },
             {
-                "label": "Walhalla Performing Arts Center — Events (no shows Dec 25–27. Next listed show is Jan 16)",
+                "label": "Walhalla Performing Arts Center — Events (no shows Dec 24–27. Next listed show is Jan 16)",
                 "url": "https://walhallapac.com/events/"
             },
             {
-                "label": "City of Pickens — Events (only City Hall holiday closures this weekend)",
+                "label": "City of Pickens — Events (only City Hall holiday closures Dec 24–27)",
                 "url": "https://cityofpickens.com/events/"
             },
             {
-                "label": "Visit Oconee SC — Events (nothing listed for Dec 25–27)",
+                "label": "Visit Oconee SC — Events (nothing listed for Dec 24–27)",
                 "url": "https://visitoconeesc.com/events/"
             },
             {
