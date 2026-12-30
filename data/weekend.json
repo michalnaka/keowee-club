@@ -42,39 +42,6 @@
                 "source": "Two Horse Distillery"
             },
             {
-                "day": "Thursday",
-                "date_display": "December 31",
-                "date": "2026-12-31",
-                "tag": "Seneca",
-                "title": "Grown Folks Singles Night, New Year's Eve edition",
-                "body": "Shorty Pee Radio's party for the 35-and-up crowd, with DJ Lil J and Gin Bryant hosting, DJ Show Nuff on the decks and Tonedrake performing. Expect dancing and adult trivia. Couples are welcome too.",
-                "note": "6–11pm Thu · 35 and up only · $10 before 8pm, $20 after · Soul Lounge 2.0, 10139A Clemson Blvd., Seneca",
-                "url": "https://www.facebook.com/yepimgin/posts/pfbid0NjQhLn2EVBS6wat9dBC4xvpWXYtVpwZyjScjYcQHGu5BHv6LczL5tWVonKDaqxz8l",
-                "source": "Gin Bryant (event co-host) on Facebook"
-            },
-            {
-                "day": "Thursday",
-                "date_display": "December 31",
-                "date": "2026-12-31",
-                "tag": "Pickens",
-                "title": "Noon Year's Eve party at the Village Library",
-                "body": "The countdown for people with a 7pm bedtime. The library rings in the new year at noon, for kids 7 and under.",
-                "note": "11:30am–noon Thu · price not stated · Village Library, 124 N. Catherine St., Pickens · 864-898-5747",
-                "url": "https://pickenscountylibrarysystem.libnet.info/events?n=1&r=days&start=2026-12-31",
-                "source": "Pickens County Library System"
-            },
-            {
-                "day": "Thursday",
-                "date_display": "December 31",
-                "date": "2026-12-31",
-                "tag": "Walhalla & Seneca",
-                "title": "Used book sale and storytime at the Oconee libraries",
-                "body": "The Friends of the Library sell used books in the basement of the Walhalla Library, and the money helps buy books for the branches. Over in Seneca, family storytime is half an hour of stories, songs and play. It's aimed at ages 0–5, but everyone's welcome.",
-                "note": "Thu: book sale 10am–3:30pm, 501 W. South Broad St., Walhalla · storytime 10:30–11am, 300 E. South 2nd St., Seneca",
-                "url": "https://oconeelibrary.org/events/2026-12-31/",
-                "source": "Oconee County Public Library"
-            },
-            {
                 "day": "Thursday–Sunday",
                 "date_display": "December 31 – January 3",
                 "date": "2026-12-31",
@@ -283,18 +250,6 @@
             {
                 "label": "Two Horse Distillery — Events (New Year's Eve party with DJ Sweat, 7–10pm; price not stated)",
                 "url": "https://www.twohorsedistillery.com/events"
-            },
-            {
-                "label": "Gin Bryant on Facebook — Grown Folks Singles Night flyer (Dec 31, 6–11pm, 35 and up, $10/$20)",
-                "url": "https://www.facebook.com/yepimgin/posts/pfbid0NjQhLn2EVBS6wat9dBC4xvpWXYtVpwZyjScjYcQHGu5BHv6LczL5tWVonKDaqxz8l"
-            },
-            {
-                "label": "Pickens County Library System — Events (Noon Year's Eve, Dec 31, 11:30am–noon)",
-                "url": "https://pickenscountylibrarysystem.libnet.info/events?n=1&r=days&start=2026-12-31"
-            },
-            {
-                "label": "Oconee County Public Library — Dec 31 calendar (book sale and Seneca storytime)",
-                "url": "https://oconeelibrary.org/events/2026-12-31/"
             },
             {
                 "label": "Clemson University — Palmetto Classic team roping (Jan 1–3, 8:30am daily, listed as free; end time not posted)",
