@@ -31,6 +31,50 @@
                 "source": "City of Pickens events calendar"
             },
             {
+                "day": "Thursday",
+                "date_display": "December 31",
+                "date": "2026-12-31",
+                "tag": "Seneca",
+                "title": "New Year's Eve party with DJ Sweat at Two Horse Distillery",
+                "body": "DJ Sweat runs the party at Seneca's distillery. It wraps at 10, so you can still make midnight at home.",
+                "note": "7–10pm Thu · price not stated on the events page · Two Horse Distillery, 1750 Blue Ridge Blvd., Seneca · 864-776-7776",
+                "url": "https://www.twohorsedistillery.com/events",
+                "source": "Two Horse Distillery"
+            },
+            {
+                "day": "Thursday",
+                "date_display": "December 31",
+                "date": "2026-12-31",
+                "tag": "Seneca",
+                "title": "Grown Folks Singles Night, New Year's Eve edition",
+                "body": "Shorty Pee Radio's party for the 35-and-up crowd, with DJ Lil J and Gin Bryant hosting, DJ Show Nuff on the decks and Tonedrake performing. Expect dancing and adult trivia. Couples are welcome too.",
+                "note": "6–11pm Thu · 35 and up only · $10 before 8pm, $20 after · Soul Lounge 2.0, 10139A Clemson Blvd., Seneca",
+                "url": "https://www.facebook.com/yepimgin/posts/pfbid0NjQhLn2EVBS6wat9dBC4xvpWXYtVpwZyjScjYcQHGu5BHv6LczL5tWVonKDaqxz8l",
+                "source": "Gin Bryant (event co-host) on Facebook"
+            },
+            {
+                "day": "Thursday",
+                "date_display": "December 31",
+                "date": "2026-12-31",
+                "tag": "Pickens",
+                "title": "Noon Year's Eve party at the Village Library",
+                "body": "The countdown for people with a 7pm bedtime. The library rings in the new year at noon, for kids 7 and under.",
+                "note": "11:30am–noon Thu · price not stated · Village Library, 124 N. Catherine St., Pickens · 864-898-5747",
+                "url": "https://pickenscountylibrarysystem.libnet.info/events?n=1&r=days&start=2026-12-31",
+                "source": "Pickens County Library System"
+            },
+            {
+                "day": "Thursday",
+                "date_display": "December 31",
+                "date": "2026-12-31",
+                "tag": "Walhalla & Seneca",
+                "title": "Used book sale and storytime at the Oconee libraries",
+                "body": "The Friends of the Library sell used books in the basement of the Walhalla Library, and the money helps buy books for the branches. Over in Seneca, family storytime is half an hour of stories, songs and play. It's aimed at ages 0–5, but everyone's welcome.",
+                "note": "Thu: book sale 10am–3:30pm, 501 W. South Broad St., Walhalla · storytime 10:30–11am, 300 E. South 2nd St., Seneca",
+                "url": "https://oconeelibrary.org/events/2026-12-31/",
+                "source": "Oconee County Public Library"
+            },
+            {
                 "day": "Thursday–Sunday",
                 "date_display": "December 31 – January 3",
                 "date": "2026-12-31",
@@ -97,6 +141,17 @@
                 "source": "Keowee Brewing"
             },
             {
+                "day": "Friday–Sunday",
+                "date_display": "January 1–3",
+                "date": "2027-01-01",
+                "tag": "Pendleton",
+                "title": "Palmetto Classic team roping at Garrison Arena",
+                "body": "Three straight mornings of team roping at Clemson's arena in Pendleton. Bring a coffee and a jacket.",
+                "note": "8:30am Fri, Sat & Sun, end time not posted · listed as free · T. Ed Garrison Arena, Pendleton",
+                "url": "https://events.clemson.edu/garrison/event/27346-palmetto-classic-team-roping",
+                "source": "Clemson University (T. Ed Garrison Arena)"
+            },
+            {
                 "day": "Saturday",
                 "date_display": "January 2",
                 "date": "2027-01-02",
@@ -108,6 +163,17 @@
                 "source": "City of Pickens events calendar"
             },
             {
+                "day": "Saturday",
+                "date_display": "January 2",
+                "date": "2027-01-02",
+                "tag": "Seneca",
+                "title": "Bitty at Two Rivers Public House",
+                "body": "The band's own flyer says \"Break the ice. Crank the volume.\" That sounds about right for the first Saturday of the year.",
+                "note": "7–9pm Sat · no cover · Two Rivers Public House, 415 E. Main St., Seneca",
+                "url": "https://www.facebook.com/RestrainingChaos/posts/pfbid0uwgWoVTrtpDzmyCDqSBNrNQfBJh7GbiCrjXmTE84fcwGm8KXpk8E78quRRGV13PXl",
+                "source": "Bitty Band on Facebook"
+            },
+            {
                 "day": "Sunday",
                 "date_display": "January 3",
                 "date": "2027-01-03",
@@ -117,6 +183,17 @@
                 "note": "$5 per person · 5 & under free · 1pm Sun (the park's pages list the end as 2pm or 2:30pm) · register online by 5pm Saturday · 500 Oconee Station Rd., Walhalla · 864-638-0079",
                 "url": "https://southcarolinaparks.com/products/10002684",
                 "source": "SC State Parks"
+            },
+            {
+                "day": "Sunday",
+                "date_display": "January 3",
+                "date": "2027-01-03",
+                "tag": "Clemson",
+                "title": "Three Kings Celebration at Holy Trinity Episcopal",
+                "body": "The parish marks Three Kings in the Parish Hall after the 10:30 service. The church is holding only one morning service this Sunday, with light refreshments afterward.",
+                "note": "11:45am–12:45pm Sun · Parish Hall, Holy Trinity Episcopal Church, 193 Old Greenville Hwy., Clemson · 864-654-5071",
+                "url": "https://www.holytrinityclemson.org/events/200/three-kings-celebration-parish-hall",
+                "source": "Holy Trinity Episcopal Church"
             }
         ],
         "plan": [
@@ -204,6 +281,34 @@
                 "url": "https://jocasseelaketours.com/all-tours/lake-tours/"
             },
             {
+                "label": "Two Horse Distillery — Events (New Year's Eve party with DJ Sweat, 7–10pm; price not stated)",
+                "url": "https://www.twohorsedistillery.com/events"
+            },
+            {
+                "label": "Gin Bryant on Facebook — Grown Folks Singles Night flyer (Dec 31, 6–11pm, 35 and up, $10/$20)",
+                "url": "https://www.facebook.com/yepimgin/posts/pfbid0NjQhLn2EVBS6wat9dBC4xvpWXYtVpwZyjScjYcQHGu5BHv6LczL5tWVonKDaqxz8l"
+            },
+            {
+                "label": "Pickens County Library System — Events (Noon Year's Eve, Dec 31, 11:30am–noon)",
+                "url": "https://pickenscountylibrarysystem.libnet.info/events?n=1&r=days&start=2026-12-31"
+            },
+            {
+                "label": "Oconee County Public Library — Dec 31 calendar (book sale and Seneca storytime)",
+                "url": "https://oconeelibrary.org/events/2026-12-31/"
+            },
+            {
+                "label": "Clemson University — Palmetto Classic team roping (Jan 1–3, 8:30am daily, listed as free; end time not posted)",
+                "url": "https://events.clemson.edu/garrison/event/27346-palmetto-classic-team-roping"
+            },
+            {
+                "label": "Bitty Band on Facebook — Two Rivers Public House flyer (Jan 2, 7–9pm, no cover)",
+                "url": "https://www.facebook.com/RestrainingChaos/posts/pfbid0uwgWoVTrtpDzmyCDqSBNrNQfBJh7GbiCrjXmTE84fcwGm8KXpk8E78quRRGV13PXl"
+            },
+            {
+                "label": "Holy Trinity Episcopal Church, Clemson — Three Kings Celebration (Jan 3, 11:45am–12:45pm)",
+                "url": "https://www.holytrinityclemson.org/events/200/three-kings-celebration-parish-hall"
+            },
+            {
                 "label": "National Weather Service — Lake Keowee forecast (Saturday mostly sunny, high near 61)",
                 "url": "https://forecast.weather.gov/MapClick.php?lat=34.85&lon=-82.93"
             },
@@ -224,7 +329,11 @@
                 "url": "https://www.blueridgeartscenter.com/"
             },
             {
-                "label": "Not readable this week: City of Walhalla, City of Clemson, Duke Energy World of Energy, Eventbrite's Seneca listings, Seneca Treehouse Project, and Two Horse Distillery (only its age check loaded). Jazz on the Alley is out of season.",
+                "label": "Left out: Art After Dark in Seneca on Jan 2. It's sold out on Eventbrite.",
+                "url": "https://www.eventbrite.com/e/art-after-dark-tickets-2004505422679"
+            },
+            {
+                "label": "Not readable this week: City of Walhalla, City of Clemson, Duke Energy World of Energy, Eventbrite's Seneca listings, and Seneca Treehouse Project. Jazz on the Alley is out of season.",
                 "url": "https://seneca.sc.us/government/departments/events-and-happenings/jazz-on-the-alley"
             }
         ]
